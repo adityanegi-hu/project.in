@@ -110,7 +110,7 @@
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <!-- Custom Stylesheet with Theme Tokens & Modals -->
-  <link rel="stylesheet" href="css/styles.css?v=35.0">
+  <link rel="stylesheet" href="css/styles.css?v=36.0">
 
   <!-- Cloudflare Edge API Endpoint -->
   <script>
@@ -133,6 +133,7 @@
       <nav class="hidden lg:flex items-center gap-8 text-[15px] font-medium" aria-label="Primary">
         <a href="#kit" class="hover:text-rust transition-colors">Inside a kit</a>
         <a href="#disciplines" class="hover:text-rust transition-colors">Disciplines</a>
+        <a href="projects/" class="hover:text-rust transition-colors">Flagship guides</a>
         <a href="#languages" class="hover:text-rust transition-colors">Languages</a>
         <a href="#path" class="hover:text-rust transition-colors">Viva prep</a>
         <a href="#integrity" class="hover:text-rust transition-colors">Honor code</a>
@@ -158,6 +159,7 @@
       <ul class="flex flex-col py-2 text-[16px] font-medium">
         <li><a href="#kit" onclick="document.getElementById('mobileNav').classList.add('hidden')" class="block py-3 border-b border-line">Inside a kit</a></li>
         <li><a href="#disciplines" onclick="document.getElementById('mobileNav').classList.add('hidden')" class="block py-3 border-b border-line">Disciplines</a></li>
+        <li><a href="projects/" class="block py-3 border-b border-line text-rust">Flagship guides</a></li>
         <li><a href="#languages" onclick="document.getElementById('mobileNav').classList.add('hidden')" class="block py-3 border-b border-line">Languages</a></li>
         <li><a href="#path" onclick="document.getElementById('mobileNav').classList.add('hidden')" class="block py-3 border-b border-line">Viva prep</a></li>
         <li><a href="#integrity" onclick="document.getElementById('mobileNav').classList.add('hidden')" class="block py-3 border-b border-line">Honor code</a></li>
@@ -206,7 +208,7 @@
               <span class="text-[13px] font-medium text-mute border border-line rounded-full px-3 py-1 font-sans">Verified</span>
             </div>
             <ul class="mt-2 divide-y divide-line">
-              <li class="flex items-start gap-4 py-4 cursor-pointer hover:bg-paper/50 rounded-lg px-2 transition-colors" onclick="window.app?.openProjectModal(window.app?.projects?.[0] || 'proj-001')">
+              <li class="flex items-start gap-4 py-4 cursor-pointer hover:bg-paper/50 rounded-lg px-2 transition-colors" onclick="window.app?.openProjectModal(window.app?.projects?.[0] || 'ai-ml-01')">
                 <i data-lucide="file-code-2" class="w-5 h-5 mt-1 text-rust shrink-0"></i>
                 <div><p class="font-medium">Reference source code</p><p class="text-[15px] text-mute">Runnable, so you can trace how it works.</p></div>
               </li>
@@ -214,7 +216,7 @@
                 <i data-lucide="presentation" class="w-5 h-5 mt-1 text-rust shrink-0"></i>
                 <div><p class="font-medium">10-slide architecture deck</p><p class="text-[15px] text-mute">Preview it in your browser.</p></div>
               </li>
-              <li class="flex items-start gap-4 py-4 cursor-pointer hover:bg-paper/50 rounded-lg px-2 transition-colors" onclick="window.app?.openProjectModal(window.app?.projects?.[0] || 'proj-001')">
+              <li class="flex items-start gap-4 py-4 cursor-pointer hover:bg-paper/50 rounded-lg px-2 transition-colors" onclick="window.app?.openProjectModal(window.app?.projects?.[0] || 'ai-ml-01')">
                 <i data-lucide="file-text" class="w-5 h-5 mt-1 text-rust shrink-0"></i>
                 <div><p class="font-medium">IEEE-style technical synopsis</p><p class="text-[15px] text-mute">Formatted the way reviewers expect.</p></div>
               </li>
@@ -451,7 +453,7 @@
             <h3 class="mt-5 text-xl font-medium">Preview the deck</h3>
             <p class="mt-2 text-[16px] text-mute font-sans">Use Presentation Studio to read the 10-slide architecture walkthrough in your browser.</p>
           </li>
-          <li class="reveal md:px-8 md:border-r border-line cursor-pointer hover:opacity-85 transition-opacity" onclick="window.app?.openProjectModal(window.app?.projects?.[0] || 'proj-001')">
+          <li class="reveal md:px-8 md:border-r border-line cursor-pointer hover:opacity-85 transition-opacity" onclick="window.app?.openProjectModal(window.app?.projects?.[0] || 'ai-ml-01')">
             <span class="inline-flex w-11 h-11 rounded-full bg-surface border border-line text-rust items-center justify-center"><i data-lucide="terminal" class="w-5 h-5"></i></span>
             <h3 class="mt-5 text-xl font-medium">Trace the code</h3>
             <p class="mt-2 text-[16px] text-mute font-sans">Run the reference source and follow how each component connects to the diagram.</p>
@@ -462,6 +464,104 @@
             <p class="mt-2 text-[16px] text-mute font-sans">Work through the Viva Defense Simulator until you can explain every decision.</p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- Featured Flagship Architecture Guides -->
+    <section id="flagship-guides" class="border-t border-line">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-20 sm:py-24">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 reveal">
+          <div class="max-w-2xl">
+            <h2 class="text-4xl sm:text-5xl font-medium tracking-tight leading-[1.1]">Featured flagship architecture guides.</h2>
+            <p class="mt-4 text-mute font-sans">Full standalone technical articles with design rationale, runnable implementations, build steps, and examiner Q&amp;A across all 9 domains.</p>
+          </div>
+          <a href="projects/" class="inline-flex items-center gap-2 font-medium text-rust hover:text-rustdark shrink-0 font-sans">
+            Read all 27 flagship guides <i data-lucide="arrow-right" class="w-5 h-5"></i>
+          </a>
+        </div>
+
+        <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <a href="projects/ai-ml-01.html" class="reveal bg-surface border border-line hover:border-rust rounded-[18px] p-6 flex flex-col justify-between transition-colors">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider text-rust font-semibold">AI &amp; Machine Learning</span>
+              <h3 class="mt-2 font-serif text-xl font-medium">Spam SMS &amp; Email Filter with Naive Bayes</h3>
+              <p class="mt-2 text-[15px] text-mute font-sans">TF-IDF bigrams, Laplace smoothing, precision-recall threshold tuning, and Flask inference.</p>
+            </div>
+            <span class="mt-5 text-sm font-medium text-rust inline-flex items-center gap-1.5 font-sans">Read guide <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </a>
+
+          <a href="projects/c-cpp-17.html" class="reveal bg-surface border border-line hover:border-rust rounded-[18px] p-6 flex flex-col justify-between transition-colors">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider text-rust font-semibold">C / C++ Systems</span>
+              <h3 class="mt-2 font-serif text-xl font-medium">Mini Unix Shell (sh) with Pipes &amp; Redirection</h3>
+              <p class="mt-2 text-[15px] text-mute font-sans">Direct POSIX fork, execvp, pipe, dup2 file descriptor plumbing, and zombie reaping.</p>
+            </div>
+            <span class="mt-5 text-sm font-medium text-rust inline-flex items-center gap-1.5 font-sans">Read guide <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </a>
+
+          <a href="projects/web-dev-41.html" class="reveal bg-surface border border-line hover:border-rust rounded-[18px] p-6 flex flex-col justify-between transition-colors">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider text-rust font-semibold">Web &amp; Full Stack</span>
+              <h3 class="mt-2 font-serif text-xl font-medium">High-Concurrency Flash-Sale Ticket Booking</h3>
+              <p class="mt-2 text-[15px] text-mute font-sans">Atomic Redis Lua seat holds, TTL expiration, and idempotent PostgreSQL confirmation.</p>
+            </div>
+            <span class="mt-5 text-sm font-medium text-rust inline-flex items-center gap-1.5 font-sans">Read guide <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </a>
+
+          <a href="projects/iot-embedded-27.html" class="reveal bg-surface border border-line hover:border-rust rounded-[18px] p-6 flex flex-col justify-between transition-colors">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider text-rust font-semibold">IoT &amp; Embedded</span>
+              <h3 class="mt-2 font-serif text-xl font-medium">Smart Grid Solar Microinverter Monitor</h3>
+              <p class="mt-2 text-[15px] text-mute font-sans">ESP32 differential RS485 Modbus RTU polling, CRC validation, and MQTT telemetry.</p>
+            </div>
+            <span class="mt-5 text-sm font-medium text-rust inline-flex items-center gap-1.5 font-sans">Read guide <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </a>
+
+          <a href="projects/python-data-46.html" class="reveal bg-surface border border-line hover:border-rust rounded-[18px] p-6 flex flex-col justify-between transition-colors">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider text-rust font-semibold">Python &amp; Data Science</span>
+              <h3 class="mt-2 font-serif text-xl font-medium">Document Q&amp;A with LangChain &amp; FAISS RAG</h3>
+              <p class="mt-2 text-[15px] text-mute font-sans">Recursive semantic chunking, normalized embeddings, MMR retrieval, and FastAPI serving.</p>
+            </div>
+            <span class="mt-5 text-sm font-medium text-rust inline-flex items-center gap-1.5 font-sans">Read guide <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </a>
+
+          <a href="projects/blockchain-15.html" class="reveal bg-surface border border-line hover:border-rust rounded-[18px] p-6 flex flex-col justify-between transition-colors">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider text-rust font-semibold">Blockchain &amp; Web3</span>
+              <h3 class="mt-2 font-serif text-xl font-medium">Decentralized Fair Lottery with Chainlink VRF</h3>
+              <p class="mt-2 text-[15px] text-mute font-sans">Verifiable off-chain randomness, state-machine guards, and CEI reentrancy defense.</p>
+            </div>
+            <span class="mt-5 text-sm font-medium text-rust inline-flex items-center gap-1.5 font-sans">Read guide <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </a>
+
+          <a href="projects/java-41.html" class="reveal bg-surface border border-line hover:border-rust rounded-[18px] p-6 flex flex-col justify-between transition-colors">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider text-rust font-semibold">Java &amp; Enterprise</span>
+              <h3 class="mt-2 font-serif text-xl font-medium">Enterprise IAM with OAuth2 &amp; OpenID Connect</h3>
+              <p class="mt-2 text-[15px] text-mute font-sans">Spring Authorization Server with PKCE, asymmetric RS256 JWKS, and rotating refresh tokens.</p>
+            </div>
+            <span class="mt-5 text-sm font-medium text-rust inline-flex items-center gap-1.5 font-sans">Read guide <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </a>
+
+          <a href="projects/mobile-27.html" class="reveal bg-surface border border-line hover:border-rust rounded-[18px] p-6 flex flex-col justify-between transition-colors">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider text-rust font-semibold">Mobile Flutter</span>
+              <h3 class="mt-2 font-serif text-xl font-medium">E-Commerce App with Razorpay Verification</h3>
+              <p class="mt-2 text-[15px] text-mute font-sans">Server-side paise price calculation, HMAC-SHA256 signature verification, and live tracking.</p>
+            </div>
+            <span class="mt-5 text-sm font-medium text-rust inline-flex items-center gap-1.5 font-sans">Read guide <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </a>
+
+          <a href="projects/cybersecurity-27.html" class="reveal bg-surface border border-line hover:border-rust rounded-[18px] p-6 flex flex-col justify-between transition-colors">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider text-rust font-semibold">Cybersecurity &amp; Cloud</span>
+              <h3 class="mt-2 font-serif text-xl font-medium">Deep Learning Network Intrusion Detector</h3>
+              <p class="mt-2 text-[15px] text-mute font-sans">Unsupervised PyTorch flow autoencoder calibrated via 99th-percentile baseline MSE.</p>
+            </div>
+            <span class="mt-5 text-sm font-medium text-rust inline-flex items-center gap-1.5 font-sans">Read guide <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -515,6 +615,7 @@
         <nav class="md:col-span-4" aria-label="Engineering resources">
           <h3 class="font-sans font-semibold text-[16px]">Engineering resources</h3>
           <ul class="mt-4 space-y-3 text-[16px] text-mute font-sans">
+            <li><a href="projects/" class="hover:text-rust transition-colors">Flagship architecture guides (27 deep-dives)</a></li>
             <li><a href="#disciplines" onclick="window.explorer?.navigateTo(['Browse All 450 Projects'])" class="hover:text-rust transition-colors">All 450 project blueprints</a></li>
             <li><a href="#/B.Tech" onclick="window.explorer?.navigateTo(['B.Tech'])" class="hover:text-rust transition-colors">B.Tech architecture blueprints</a></li>
             <li><a href="#" onclick="event.preventDefault(); window.app?.openCustomizerModal()" class="hover:text-rust transition-colors">Presentation Studio</a></li>

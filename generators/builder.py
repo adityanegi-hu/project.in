@@ -16,6 +16,7 @@ from .models import FullProject, ProjectMeta
 from .catalog import PROJECTS_META
 from .slides import generate_presentation_slides
 from .domains import generate_full_code_files
+from .flagships import CURATED_FLAGSHIPS
 
 
 def build_full_project(p: ProjectMeta) -> FullProject:
@@ -75,6 +76,30 @@ def build_full_project(p: ProjectMeta) -> FullProject:
             "answer": "We performed unit testing on individual modules, input boundary validation, and stress-tested concurrent operations to ensure zero unhandled runtime exceptions."
         }
     ]
+
+    if p["id"] in CURATED_FLAGSHIPS:
+        cf = CURATED_FLAGSHIPS[p["id"]]
+        synopsis = {
+            "abstract": " ".join(cf["overview_paragraphs"]),
+            "objectives": cf["objectives"],
+            "existingSystemIssues": cf["existing_issues"],
+            "proposedSystemAdvantages": cf["proposed_advantages"],
+            "systemRequirements": cf["system_requirements"],
+        }
+        slides = [
+            {
+                "slideNumber": idx,
+                "type": slides[idx - 1]["type"] if idx - 1 < len(slides) else "content",
+                "title": s_title,
+                "subtitle": s_desc,
+                "bullets": [s_desc],
+                "notes": s_desc,
+                "speakerNotes": s_desc,
+            }
+            for idx, (s_title, s_desc) in enumerate(cf["slides"], 1)
+        ]
+        code_files = cf["codeFiles"]
+        viva_q = cf["vivaQuestions"]
 
     return {
         **p,

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#0a0e1a">
+  <meta name="theme-color" content="#F3EFE6">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CZX1KYVMT3"></script>
@@ -19,9 +19,9 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7748523184523238"
      crossorigin="anonymous"></script>
 
-  <title>Smart Home LED Automation via Bluetooth HC-05 - Architecture, Source Code & Viva Defense | ForgeProject</title>
+  <title>Smart Home LED Automation via Bluetooth HC-05 - Architecture, Source Code &amp; Viva Defense | ForgeProject</title>
   <meta name="description"
-    content="Controls room lights and AC appliances from an Android smartphone via Bluetooth. Complete verified open-source engineering blueprint including architecture overview, tech stack, system requirements, and viva defense Q&A.">
+    content="Controls room lights and AC appliances from an Android smartphone via Bluetooth. Complete engineering architecture guide with runnable source code, setup steps, system trade-offs, and viva defense Q&amp;A.">
   <link rel="canonical" href="https://forgeproject.tech/projects/iot-embedded-01.html">
   <meta name="robots" content="index, follow">
 
@@ -33,7 +33,7 @@
   <meta property="og:site_name" content="ForgeProject">
   <meta property="og:image" content="https://forgeproject.tech/og-banner.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Smart Home LED Automation via Bluetooth HC-05 - Architecture Blueprint">
+  <meta name="twitter:title" content="Smart Home LED Automation via Bluetooth HC-05 - Architecture Guide">
   <meta name="twitter:description" content="Controls room lights and AC appliances from an Android smartphone via Bluetooth.">
   <meta name="twitter:image" content="https://forgeproject.tech/og-banner.png">
 
@@ -59,12 +59,12 @@
         }
       },
       "author": {
-        "@type": "Organization",
-        "name": "ForgeProject Engineering Research Lab"
+        "@type": "Person",
+        "name": "Aditya Negi"
       },
       "proficiencyLevel": "Easy",
       "keywords": "Arduino C++, HC-05, Relay Module, MIT App Inventor, IoT & Hardware",
-      "articleBody": "Smart Home LED Automation via Bluetooth HC-05 is an accessible and well-structured iot &amp; hardware project that controls room lights and AC appliances from an Android smartphone via Bluetooth. Built with Arduino C++, HC-05, Relay Module, MIT App Inventor, this implementation demonstrates practical application of HC-05 and Relay Module in solving real-world iot &amp; hardware challenges. Designed for 1st year project students pursuing B.Tech, BCA, B.Sc, the project includes a complete working codebase, architectural documentation, IEEE-format synopsis, and viva defense preparation materials."
+      "articleBody": "Controlling mains AC appliances or high-brightness LED arrays from an Android smartphone over short-range Bluetooth uses an Arduino Uno/Nano paired with an HC-05 SPP (Serial Port Profile) module and an opto-isolated relay board. Rather than switching loads directly from a GPIO pin (which can only source ~20\u201340 mA at 5 V), the microcontroller drives an optocoupler input stage that safely isolates low-voltage logic from AC load circuits. The firmware implements a deterministic ASCII command protocol over SoftwareSerial with newline framing, state acknowledgments back to the mobile app, and explicit power-on safe defaults so relays never chatter or unexpectedly energize appliances after a brownout reset."
     },
     {
       "@type": "SoftwareSourceCode",
@@ -80,17 +80,17 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236366f1'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3C/svg%3E">
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23B23A14'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3C/svg%3E">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="../css/styles.css?v=34.4">
-  <link rel="stylesheet" href="../css/legal.css?v=34.4">
-  <link rel="stylesheet" href="../css/project-page.css?v=1.0">
+  <link rel="stylesheet" href="../css/styles.css?v=36.0">
+  <link rel="stylesheet" href="../css/legal.css?v=36.0">
+  <link rel="stylesheet" href="../css/project-page.css?v=2.0">
 
   <!-- Lucide Icons -->
   <script defer src="https://unpkg.com/lucide@latest"></script>
@@ -103,14 +103,14 @@
       <div class="pyq-logo-group">
         <a href="../index.html" class="pyq-logo-link">
           <span class="pyq-logo-title">Forge<span class="pyq-logo-accent">Project</span></span>
-          <span class="pyq-logo-sub">Engineering Reference Architectures & Open-Source Code</span>
+          <span class="pyq-logo-sub">Engineering Reference Architectures &amp; Open-Source Code</span>
         </a>
       </div>
 
       <div class="pyq-header-right">
         <nav class="pyq-nav-links">
           <a href="../index.html" class="pyq-nav-link">Catalog Explorer</a>
-          <a href="index.html" class="pyq-nav-link" style="color: var(--accent-secondary); font-weight: 600;">All Projects</a>
+          <a href="index.html" class="pyq-nav-link" style="color: var(--accent-primary); font-weight: 600;">Flagship Guides</a>
           <a href="../about.html" class="pyq-nav-link">About</a>
           <a href="../contact.html" class="pyq-nav-link">Contact</a>
           <a href="../terms.html" class="pyq-nav-link">Honor Code</a>
@@ -125,9 +125,9 @@
     <nav class="project-breadcrumb" aria-label="breadcrumb">
       <a href="../index.html"><i data-lucide="home" style="width: 14px; height: 14px; vertical-align: middle;"></i> Home</a>
       <span class="crumb-sep">/</span>
-      <a href="index.html">Projects</a>
+      <a href="index.html">Flagship Guides</a>
       <span class="crumb-sep">/</span>
-      <a href="../index.html#/iot-embedded">IoT &amp; Hardware</a>
+      <a href="index.html#iot-embedded">IoT &amp; Hardware</a>
       <span class="crumb-sep">/</span>
       <span class="current">Smart Home LED Automation via Bluetooth HC-05</span>
     </nav>
@@ -150,13 +150,10 @@
 
       <div class="project-action-bar">
         <a href="../index.html#/iot-embedded-01" class="btn-launch">
-          <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Launch Interactive Studio & Viewer
+          <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Open in Interactive Viewer
         </a>
         <a href="#architecture" class="btn-anchor">
           <i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Architecture
-        </a>
-        <a href="#specs" class="btn-anchor">
-          <i data-lucide="cpu" style="width: 16px; height: 16px;"></i> Specifications
         </a>
         <a href="#code" class="btn-anchor">
           <i data-lucide="code" style="width: 16px; height: 16px;"></i> Source Code
@@ -167,229 +164,222 @@
       </div>
     </header>
 
-    <!-- Section 1: Executive Summary & Abstract -->
+    <!-- Section 1: Architecture Overview -->
     <section class="project-section" id="architecture">
-      <h2><i data-lucide="file-text" style="color: var(--accent-primary);"></i> 1. Executive Summary & Architecture Overview</h2>
-      <p>Smart Home LED Automation via Bluetooth HC-05 is an accessible and well-structured iot &amp; hardware project that controls room lights and AC appliances from an Android smartphone via Bluetooth. Built with Arduino C++, HC-05, Relay Module, MIT App Inventor, this implementation demonstrates practical application of HC-05 and Relay Module in solving real-world iot &amp; hardware challenges. Designed for 1st year project students pursuing B.Tech, BCA, B.Sc, the project includes a complete working codebase, architectural documentation, IEEE-format synopsis, and viva defense preparation materials.</p>
+      <h2><i data-lucide="file-text" style="color: var(--accent-primary);"></i> 1. Architecture Overview &amp; Design Rationale</h2>
+      <p>Controlling mains AC appliances or high-brightness LED arrays from an Android smartphone over short-range Bluetooth uses an Arduino Uno/Nano paired with an HC-05 SPP (Serial Port Profile) module and an opto-isolated relay board. Rather than switching loads directly from a GPIO pin (which can only source ~20–40 mA at 5 V), the microcontroller drives an optocoupler input stage that safely isolates low-voltage logic from AC load circuits.</p><p>The firmware implements a deterministic ASCII command protocol over SoftwareSerial with newline framing, state acknowledgments back to the mobile app, and explicit power-on safe defaults so relays never chatter or unexpectedly energize appliances after a brownout reset.</p>
     </section>
 
-    <!-- Section 2: Key Engineering Objectives -->
+    <!-- Section 2: Core Technical Objectives -->
     <section class="project-section">
-      <h2><i data-lucide="target" style="color: var(--accent-secondary);"></i> 2. Core Technical Objectives</h2>
+      <h2><i data-lucide="target" style="color: var(--accent-primary);"></i> 2. Core Technical Objectives</h2>
       <ul>
-        <li>Develop a responsive full-stack web application that controls room lights and AC appliances from an Android smartphone via Bluetooth with a modern Arduino C++ frontend.</li><li>Deploy the application with environment configuration, build optimization, and production-ready security headers.</li><li>Implement a database layer with Relay Module, CRUD operations, and query optimization.</li>
+        <li>Establish reliable 9600-baud UART communication between the HC-05 Bluetooth module and Arduino using a resistor voltage divider on the HC-05 RX line (5 V -&gt; 3.3 V).</li><li>Handle active-low opto-isolated relay modules cleanly by initializing output pins HIGH before setting pinMode(OUTPUT) to eliminate boot-time relay clicks.</li><li>Implement a bounded serial command parser (&#x27;L1_ON&#x27;, &#x27;L1_OFF&#x27;, &#x27;ALL_OFF&#x27;, &#x27;STATUS&#x27;) that returns current relay states to the smartphone client.</li><li>Include a physical momentary override push-button with software debounce so lights still operate if Bluetooth is disconnected.</li>
       </ul>
     </section>
 
-    <!-- Section 3: Problem Statement & Existing System Challenges -->
+    <!-- Section 3: Bottlenecks in Prior Art -->
     <section class="project-section">
-      <h2><i data-lucide="alert-circle" style="color: var(--accent-rose);"></i> 3. Problem Statement & Bottlenecks in Prior Art</h2>
-      <ul><li>Manual smart home led automation workflows involve repetitive data entry across disconnected forms with no client-side validation or auto-save functionality.</li><li>Legacy web solutions use synchronous blocking architectures that cannot handle concurrent WebSocket connections or real-time event streams.</li><li>Absence of structured error handling, loading states, and optimistic UI updates creates a frustrating and unreliable user experience.</li></ul>
+      <h2><i data-lucide="alert-circle" style="color: var(--accent-primary);"></i> 3. Problem Statement &amp; Bottlenecks in Prior Art</h2>
+      <ul>
+        <li>Connecting Arduino TX (5 V) directly to HC-05 RX (3.3 V tolerant) overstresses the Bluetooth UART transceiver over time.</li><li>Setting pinMode(pin, OUTPUT) before digitalWrite(pin, HIGH) on active-low relay boards pulses the relay ON for several milliseconds on every reset.</li><li>Reading single characters without framing or debounce causes erratic switching when noisy serial bytes or multiple commands arrive.</li>
+      </ul>
     </section>
 
-    <!-- Section 4: Proposed Architecture & Key Technical Advantages -->
+    <!-- Section 4: Proposed Architecture & Advantages -->
     <section class="project-section">
-      <h2><i data-lucide="check-circle-2" style="color: var(--accent-emerald);"></i> 4. Proposed Architecture & Engineering Advantages</h2>
-      <ul><li>Responsive single-page application with component-based architecture, client-side routing, and optimistic UI updates for instant user feedback.</li><li>RESTful API backend with input sanitization, JWT authentication, paginated responses, and structured error handling middleware.</li><li>Mobile-first responsive design with CSS Grid/Flexbox layouts, touch-optimized interactions, and progressive web app (PWA) offline capabilities.</li></ul>
+      <h2><i data-lucide="check-circle-2" style="color: var(--accent-emerald);"></i> 4. Proposed Architecture &amp; Engineering Advantages</h2>
+      <ul>
+        <li>Glitch-free active-low initialization prevents unintended appliance surges during power-up or watchdog resets.</li><li>Bidirectional status sync lets the Android UI reflect true hardware state even when toggled via the physical wall override button.</li><li>Zero Wi-Fi dependency makes the node work reliably in rooms without internet or router infrastructure.</li>
+      </ul>
     </section>
 
-    <!-- Section 5: System Specifications & Environment Requirements -->
+    <!-- Setup & Verification -->
+    <section class="project-section" id="setup">
+      <h2><i data-lucide="terminal" style="color: var(--accent-primary);"></i> Setup, Build &amp; Verification</h2>
+      <ol>
+        <li><code>Wire HC-05 TX -&gt; Arduino D10, and Arduino D11 -&gt; 1k/2k resistor voltage divider -&gt; HC-05 RX</code></li><li><code>Connect Relay IN1/IN2 to Arduino D4/D5 (power relay JD-VCC from an external 5V supply if driving multiple coils)</code></li><li><code>Disconnect HC-05 if using hardware Serial0 during upload, then flash firmware.ino via Arduino IDE</code></li><li><code>Pair smartphone with HC-05 (default PIN 1234) and send &#x27;1&#x27;, &#x27;0&#x27;, or &#x27;STATUS\n&#x27; from a Bluetooth SPP terminal</code></li>
+      </ol>
+      <h3>Engineering Trade-offs &amp; Edge Cases</h3>
+      <ul>
+        <li>SoftwareSerial uses pin-change interrupts and can conflict with Servo or NeoPixel timing libraries; moving to hardware Serial1 on Arduino Mega/ESP32 avoids interrupt jitter.</li><li>Classic Bluetooth (HC-05 SPP) is straightforward for Android MIT App Inventor apps, whereas iOS requires BLE (HM-10 or ESP32 GATT) because Apple restricts classic SPP profiles.</li><li>Mechanical relays have finite contact life (~100k cycles) and audible clicks; solid-state relays (SSRs) offer silent switching for resistive AC loads.</li>
+      </ul>
+    </section>
+
+    <!-- Section 5: System Specifications -->
     <section class="project-section" id="specs">
-      <h2><i data-lucide="hard-drive" style="color: var(--accent-amber);"></i> 5. System Specifications & Deployment Requirements</h2>
+      <h2><i data-lucide="hard-drive" style="color: var(--accent-amber);"></i> System Specifications &amp; Environment</h2>
       <div class="specs-grid">
         <div class="spec-box">
           <h4><i data-lucide="cpu" style="width: 16px; height: 16px;"></i> Hardware Configuration</h4>
-          <p>Standard PC/Laptop with 4GB+ RAM, Arduino C++ development environment, modern web browser (Chrome/Firefox), and local development server</p>
+          <p>Arduino Uno/Nano, HC-05 Bluetooth Module, 2-Channel 5V Opto-Isolated Relay, 1k+2k Ohm Resistors, Tactile Button</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="terminal" style="width: 16px; height: 16px;"></i> Software & Runtime Environment</h4>
-          <p>Arduino C++, HC-05, Relay Module, MIT App Inventor with required dependencies installed via package manager, modern IDE or code editor, and Git version control for project management</p>
+          <h4><i data-lucide="terminal" style="width: 16px; height: 16px;"></i> Software &amp; Runtime</h4>
+          <p>Arduino IDE 2.x (C++), Android Bluetooth SPP Terminal / MIT App Inventor</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Target Engineering Disciplines</h4>
+          <h4><i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Target Disciplines</h4>
           <p>B.Tech, BCA, B.Sc • 1st Year Project</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="activity" style="width: 16px; height: 16px;"></i> Implementation Complexity</h4>
-          <p>Easy Level Implementation</p>
+          <h4><i data-lucide="activity" style="width: 16px; height: 16px;"></i> Complexity Level</h4>
+          <p>Easy Implementation</p>
         </div>
       </div>
     </section>
 
-    <!-- Section 6: Source Code Architecture & File Manifest -->
+    <!-- Section 6: Source Code Architecture -->
     <section class="project-section" id="code">
-      <h2><i data-lucide="folder-code" style="color: var(--accent-purple);"></i> 6. Source Code Architecture & Module Manifest</h2>
-      <p>This project repository is organized into modular files designed for clean separation of concerns, high readability, and rapid local execution:</p>
-      
+      <h2><i data-lucide="folder-code" style="color: var(--accent-primary);"></i> Source Code Architecture &amp; Primary Module</h2>
+      <p>Files included in the reference kit:</p>
+
       <div class="file-manifest-list">
         
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>firmware/main.ino</span>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
+            <span>firmware.ino</span>
           </div>
           <span class="file-lang-badge">cpp</span>
         </div>
-        
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>backend/telemetry_server.py</span>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
+            <span>wiring_notes.md</span>
           </div>
-          <span class="file-lang-badge">python</span>
+          <span class="file-lang-badge">markdown</span>
         </div>
-        
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/index.html</span>
-          </div>
-          <span class="file-lang-badge">html</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/app.js</span>
-          </div>
-          <span class="file-lang-badge">javascript</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>database/schema.sql</span>
-          </div>
-          <span class="file-lang-badge">sql</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>requirements.txt</span>
-          </div>
-          <span class="file-lang-badge">text</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/styles.css</span>
-          </div>
-          <span class="file-lang-badge">css</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
             <span>README.md</span>
           </div>
           <span class="file-lang-badge">markdown</span>
         </div>
-        
       </div>
 
-      <!-- Primary Source Code Preview Block -->
       
       <div class="code-preview-block">
         <div class="code-header">
-          <span>Primary Module: <strong>firmware/main.ino</strong></span>
-          <span>Open-Source Implementation</span>
+          <span>Primary Module: <strong>firmware.ino</strong></span>
+          <span>Reference Implementation</span>
         </div>
-        <pre><code>/* ===================================================================
-   Smart Home LED Automation via Bluetooth HC-05 - Microcontroller Firmware (ESP32 / Arduino C++)
-   Academic Level: 1st Year Project | Degrees: B.Tech, BCA, B.Sc
-   =================================================================== */
+        <pre><code>#include &lt;SoftwareSerial.h&gt;
 
-#include &lt;Arduino.h&gt;
+// HC-05 TX -&gt; D10 (Arduino RX), Arduino TX D11 -&gt; Voltage Divider -&gt; HC-05 RX
+SoftwareSerial btSerial(10, 11);
 
-#define SENSOR_PIN 34
-#define RELAY_PIN 23
-#define STATUS_LED 2
-#define BUZZER_PIN 19
+const uint8_t RELAY_PINS[2] = {4, 5};
+const uint8_t BTN_PIN = 2;
+const bool ACTIVE_LOW = true;
 
-float sensorValue = 0.0;
-bool relayState = false;
-unsigned long lastTelemetryTime = 0;
-const unsigned long telemetryInterval = 2000;
+bool relayState[2] = {false, false};
+String cmdBuffer = &quot;&quot;;
+unsigned long lastBtnPress = 0;
+
+void applyRelay(uint8_t idx, bool on) {
+  if (idx &gt;= 2) return;
+  relayState[idx] = on;
+  uint8_t level = ACTIVE_LOW ? (on ? LOW : HIGH) : (on ? HIGH : LOW);
+  digitalWrite(RELAY_PINS[idx], level);
+}
+
+void sendStatus() {
+  btSerial.print(&quot;STATE:&quot;);
+  btSerial.print(relayState[0] ? &quot;1&quot; : &quot;0&quot;);
+  btSerial.print(&quot;,&quot;);
+  btSerial.println(relayState[1] ? &quot;1&quot; : &quot;0&quot;);
+}
+
+void processCommand(String cmd) {
+  cmd.trim();
+  cmd.toUpperCase();
+  if (cmd == &quot;L1_ON&quot;)       applyRelay(0, true);
+  else if (cmd == &quot;L1_OFF&quot;) applyRelay(0, false);
+  else if (cmd == &quot;L2_ON&quot;)  applyRelay(1, true);
+  else if (cmd == &quot;L2_OFF&quot;) applyRelay(1, false);
+  else if (cmd == &quot;ALL_OFF&quot;) { applyRelay(0, false); applyRelay(1, false); }
+  else if (cmd != &quot;STATUS&quot;) return;
+  sendStatus();
+}
 
 void setup() {
-  Serial.begin(115200);
-  pinMode(SENSOR_PIN, INPUT);
-  pinMode(RELAY_PIN, OUTPUT);
-  pinMode(STATUS_LED, OUTPUT);
-  pinMode(BUZZER_PIN, OUTPUT);
-
-  digitalWrite(RELAY_PIN, LOW);
-  digitalWrite(STATUS_LED, HIGH);
-  Serial.println(&quot;[SYSTEM INIT] Smart Home LED Automation via Bluetooth HC-05 Firmware Booted Successfully.&quot;);
+  // Pre-load OFF level before OUTPUT mode to prevent active-low boot chatter
+  for (uint8_t i = 0; i &lt; 2; i++) {
+    digitalWrite(RELAY_PINS[i], ACTIVE_LOW ? HIGH : LOW);
+    pinMode(RELAY_PINS[i], OUTPUT);
+  }
+  pinMode(BTN_PIN, INPUT_PULLUP);
+  Serial.begin(9600);
+  btSerial.begin(9600);
 }
 
 void loop() {
-  unsigned long now = millis();
-  if (now - lastTelemetryTime &gt;= telemetryInterval) {
-    lastTelemetryTime = now;
-    
-    // Read analog transducer value
-    int raw = analogRead(SENSOR_PIN);
-    sensorValue = (raw / 4095.0) * 100.0; // Scaled percentage
-    
-    // Safety Threshold Logic
-    if (sensorValue &gt; 75.0) {
-      relayState = true;
-      digitalWrite(RELAY_PIN, HIGH);
-      digitalWrite(BUZZER_PIN, HIGH);
-      Serial.printf(&quot;[ALERT] Sensor Exceeded Threshold! Value: %.2f%% | Actuator: ON\n&quot;, sensorValue);
-    } else {
-      relayState = false;
-      digitalWrite(RELAY_PIN, LOW);
-      digitalWrite(BUZZER_PIN, LOW);
-      Serial.printf(&quot;[TELEMETRY] Sensor: %.2f%% | Relay: OFF\n&quot;, sensorValue);
+  while (btSerial.available()) {
+    char c = (char)btSerial.read();
+    if (c == &#x27;\n&#x27; || c == &#x27;\r&#x27;) {
+      if (cmdBuffer.length() &gt; 0) {
+        processCommand(cmdBuffer);
+        cmdBuffer = &quot;&quot;;
+      }
+    } else if (cmdBuffer.length() &lt; 24) {
+      cmdBuffer += c;
     }
+  }
+
+  if (digitalRead(BTN_PIN) == LOW &amp;&amp; millis() - lastBtnPress &gt; 250) {
+    lastBtnPress = millis();
+    applyRelay(0, !relayState[0]);
+    sendStatus();
   }
 }</code></pre>
       </div>
       
     </section>
 
-    <!-- Section 7: Viva-Voce Technical Defense & Interview Preparation -->
+    <!-- Section 7: Viva-Voce Technical Defense -->
     <section class="project-section" id="viva">
-      <h2><i data-lucide="help-circle" style="color: var(--accent-secondary);"></i> 7. Viva-Voce Defense Q&A & Technical Discussion</h2>
-      <p>Prepare for comprehensive technical reviews, capstone defenses, and engineering viva examinations with these examiner-curated questions and authoritative architectural answers:</p>
-      
+      <h2><i data-lucide="help-circle" style="color: var(--accent-primary);"></i> Viva-Voce Defense Q&amp;A</h2>
+      <p>Technical defense questions focusing on design choices, failure modes, and architectural trade-offs:</p>
+
       <div class="viva-card-list">
         
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q1.</span>
-            <span>What is the primary objective of Smart Home LED Automation via Bluetooth HC-05 and what real-world problem does it solve?</span>
+            <span>Why do we need a voltage divider between Arduino TX (D11) and HC-05 RX?</span>
           </div>
-          <p class="viva-answer">The primary objective of Smart Home LED Automation via Bluetooth HC-05 is to controls room lights and AC appliances from an Android smartphone via Bluetooth. This addresses a real-world need in iot &amp; hardware where smart home led automation processes are often handled manually or with outdated tools. Our system uses Arduino C++, HC-05, Relay Module, MIT App Inventor to provide an automated, reliable, and efficient solution that can be deployed in practical scenarios.</p>
+          <p class="viva-answer">Arduino Uno I/O pins output 5 V logic, whereas the HC-05 module&#x27;s internal CSR BC417 chip operates at 3.3 V logic. A 1 kOhm + 2 kOhm resistor divider drops 5 V to ~3.33 V, protecting the HC-05 RX pin without needing an active level shifter at 9600 baud.</p>
         </div>
-        
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q2.</span>
-            <span>Why did you choose Arduino C++ over other alternatives for this project?</span>
+            <span>Why write HIGH to an active-low relay pin before calling pinMode(pin, OUTPUT)?</span>
           </div>
-          <p class="viva-answer">We chose Arduino C++ as the primary technology because it offers a rich ecosystem of frameworks and libraries that aligns with the requirements of this iot &amp; hardware project. Specifically, HC-05 was selected for its component-based architecture and reactive rendering, making the overall stack optimal for building a easy-level 1st year project implementation.</p>
+          <p class="viva-answer">An Arduino pin defaults to INPUT (high impedance). Setting pinMode(OUTPUT) first initializes the output register LOW, which immediately triggers an active-low relay for a few milliseconds until the next line sets it HIGH. Writing HIGH first enables the pull-up and ensures the pin transitions cleanly to OUTPUT HIGH.</p>
         </div>
-        
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q3.</span>
-            <span>How did you test and validate the system against edge cases and exceptions?</span>
+            <span>How does an optocoupler on the relay board protect the microcontroller?</span>
           </div>
-          <p class="viva-answer">We validated the system through multiple testing layers: unit tests for individual API endpoints, database queries, and frontend component renders; integration tests verifying the interaction between frontend forms, backend API routes, and database persistence; and boundary testing with malformed inputs, edge cases, and stress conditions to ensure robust error handling throughout the application.</p>
+          <p class="viva-answer">The optocoupler uses an internal infrared LED and phototransistor to couple the switching signal optically with zero direct copper path between the microcontroller logic and the relay coil / AC mains side, blocking inductive flyback spikes.</p>
         </div>
-        
+        <div class="viva-card">
+          <div class="viva-question">
+            <span class="viva-question-num">Q4.</span>
+            <span>Why can&#x27;t HC-05 connect directly to an iPhone app built with standard CoreBluetooth?</span>
+          </div>
+          <p class="viva-answer">HC-05 implements Bluetooth Classic SPP (v2.0+EDR), which Apple restricts to MFi-licensed accessories. Supporting iOS without MFi requires a Bluetooth Low Energy (BLE) GATT module such as HM-10 or an ESP32.</p>
+        </div>
       </div>
     </section>
 
     <!-- Section 8: Presentation Deck Outline -->
     <section class="project-section">
-      <h2><i data-lucide="presentation" style="color: var(--accent-primary);"></i> 8. 10-Slide Architectural Presentation Outline</h2>
-      <p>This project features a structured 10-slide architectural deck ready for interactive walkthroughs in the in-browser presentation studio:</p>
+      <h2><i data-lucide="presentation" style="color: var(--accent-primary);"></i> 10-Slide Architectural Presentation Outline</h2>
+      <p>Structured walkthrough ready to preview or customize inside the browser Presentation Studio:</p>
       <div class="slides-grid">
         
         <div class="slide-mini-card">
@@ -398,148 +388,134 @@ void loop() {
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
           <div class="slide-mini-title">Smart Home LED Automation via Bluetooth HC-05</div>
-          <p class="slide-mini-desc">Respected examiners, today we present our project: Smart Home LED Automation via Bluetooth HC-05.</p>
+          <p class="slide-mini-desc">Low-cost isolated UART relay switching with hardware override</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 02</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Problem Statement &amp; Motivation</div>
-          <p class="slide-mini-desc">Emphasize the problem statement and motivation.</p>
+          <div class="slide-mini-title">Problem &amp; Safety Motivation</div>
+          <p class="slide-mini-desc">Safe low-voltage isolation and reliable local control without Wi-Fi</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 03</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Literature Review &amp; Comparison</div>
-          <p class="slide-mini-desc">Highlight architectural advantages over existing approaches.</p>
+          <div class="slide-mini-title">Hardware Block Diagram</div>
+          <p class="slide-mini-desc">Arduino Uno, HC-05 SPP, 3.3V level divider, and opto-isolated relays</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 04</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">System Architecture &amp; Data Flow</div>
-          <p class="slide-mini-desc">Walk the committee through the 5 execution stages.</p>
+          <div class="slide-mini-title">Electrical Protection Design</div>
+          <p class="slide-mini-desc">Preventing active-low boot chatter and inductive coil voltage spikes</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 05</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Technology Stack &amp; Specs</div>
-          <p class="slide-mini-desc">Justify why these specific tools were chosen.</p>
+          <div class="slide-mini-title">UART Framing Protocol</div>
+          <p class="slide-mini-desc">Bounded newline-delimited commands (L1_ON, L1_OFF, ALL_OFF, STATUS)</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 06</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Core Modules &amp; Methodology</div>
-          <p class="slide-mini-desc">Explain module synchronization and data flow.</p>
+          <div class="slide-mini-title">Manual Override &amp; Debounce</div>
+          <p class="slide-mini-desc">250ms debounced tactile switch with bidirectional state sync</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 07</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Experimental Results &amp; Validation</div>
-          <p class="slide-mini-desc">Present empirical metrics and benchmarks.</p>
+          <div class="slide-mini-title">Android Companion Flow</div>
+          <p class="slide-mini-desc">MIT App Inventor SPP client parsing live STATE:x,y telemetry</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 08</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Live Demonstration Walkthrough</div>
-          <p class="slide-mini-desc">Demonstrate the working project live.</p>
+          <div class="slide-mini-title">Testing &amp; Load Verification</div>
+          <p class="slide-mini-desc">Checking 5V rail brownout stability under simultaneous relay activation</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 09</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Future Scope &amp; Enhancements</div>
-          <p class="slide-mini-desc">Explain future roadmap and scalability.</p>
+          <div class="slide-mini-title">Live Hardware Walkthrough</div>
+          <p class="slide-mini-desc">Pairing, toggling channels, and verifying instant physical override</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 10</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Conclusion &amp; Examiner Defense Q&amp;A</div>
-          <p class="slide-mini-desc">Conclude and invite questions.</p>
+          <div class="slide-mini-title">Limitations &amp; Upgrade Path</div>
+          <p class="slide-mini-desc">Migrating to ESP32 for dual BLE + Wi-Fi MQTT cloud control</p>
         </div>
-        
       </div>
     </section>
 
-    <!-- Section 9: Academic Integrity & Fair-Use Notice -->
+    <!-- Section 9: Academic Integrity -->
     <section class="project-section">
-      <h2><i data-lucide="shield-check" style="color: var(--accent-emerald);"></i> 9. Academic Integrity & Educational Fair-Use Policy</h2>
+      <h2><i data-lucide="shield-check" style="color: var(--accent-emerald);"></i> Academic Integrity &amp; Fair-Use Policy</h2>
       <div class="legal-callout-box callout-amber" style="margin-top: 0.5rem;">
         <div class="legal-callout-title">
           <i data-lucide="alert-triangle" style="width: 18px; height: 18px; color: var(--accent-amber);"></i>
-          Educational Resource & Honor Code Notice
+          Educational Resource &amp; Honor Code Notice
         </div>
         <p>
-          This project architecture blueprint and its accompanying source implementations are provided strictly as <strong>open educational resources</strong> under the MIT License. They are intended for self-study, reference implementation, and viva interview rehearsal.
-          <br><br>
-          <strong>Notice:</strong> ForgeProject prohibits the uncredited or direct submission of these materials as original student coursework. Users are expected to study the architectural patterns, experiment with algorithms, and build original, independent solutions in accordance with institutional academic integrity policies.
+          This architecture guide and its accompanying source code are provided strictly as <strong>open educational resources</strong> under the MIT License for self-study, system design analysis, and viva rehearsal.
+          Direct uncredited submission as original coursework is prohibited.
         </p>
       </div>
     </section>
 
-    <!-- Section 10: Related Projects in Same Domain -->
+    <!-- Section 10: Related Flagship Guides -->
     <section class="project-section">
-      <h2><i data-lucide="grid" style="color: var(--accent-secondary);"></i> 10. Related IoT &amp; Hardware Project Blueprints</h2>
-      <p>Explore other verified open-source engineering implementations in the same domain:</p>
+      <h2><i data-lucide="grid" style="color: var(--accent-primary);"></i> Related Flagship Architecture Guides</h2>
+      <p>Continue exploring verified deep-dive guides across our curated library:</p>
       <div class="related-grid">
         
-        <a href="iot-embedded-02.html" class="related-card">
+        <a href="iot-embedded-15.html" class="related-card">
           <div>
-            <div class="related-title">Temperature &amp; Humidity Monitor with DHT11 &amp; 16x2 LCD</div>
-            <p class="related-tagline">Displays real-time ambient environment readings on an I2C LCD screen.</p>
+            <div class="related-title">GSM Vehicle Theft Alert with GPS Live Tracking</div>
+            <p class="related-tagline">Sends SMS coordinates with Google Maps link when unauthorized vehicle movement occurs.</p>
+          </div>
+          <div class="related-footer">
+            <span>Medium</span>
+            <span>Read Architecture Guide →</span>
+          </div>
+        </a>
+        <a href="iot-embedded-27.html" class="related-card">
+          <div>
+            <div class="related-title">Smart Grid Solar Microinverter Monitor</div>
+            <p class="related-tagline">Measures solar array MPPT power, grid voltage harmonics, and battery state of charge.</p>
+          </div>
+          <div class="related-footer">
+            <span>Hard</span>
+            <span>Read Architecture Guide →</span>
+          </div>
+        </a>
+        <a href="ai-ml-01.html" class="related-card">
+          <div>
+            <div class="related-title">Spam SMS &amp; Email Filter with Naive Bayes</div>
+            <p class="related-tagline">Classifies spam versus ham messages with TF-IDF vectorization and Naive Bayes.</p>
           </div>
           <div class="related-footer">
             <span>Easy</span>
-            <span>Explore Blueprint →</span>
+            <span>Read Architecture Guide →</span>
           </div>
         </a>
-        
-        <a href="iot-embedded-03.html" class="related-card">
-          <div>
-            <div class="related-title">Ultrasonic Reverse Parking Distance Sensor with Buzzer</div>
-            <p class="related-tagline">Measures vehicle reverse proximity and beeps dynamically to avoid collisions.</p>
-          </div>
-          <div class="related-footer">
-            <span>Easy</span>
-            <span>Explore Blueprint →</span>
-          </div>
-        </a>
-        
-        <a href="iot-embedded-04.html" class="related-card">
-          <div>
-            <div class="related-title">Automatic Street Light Controller using LDR &amp; Arduino</div>
-            <p class="related-tagline">Saves municipal energy by auto-switching streetlights based on ambient sunlight.</p>
-          </div>
-          <div class="related-footer">
-            <span>Easy</span>
-            <span>Explore Blueprint →</span>
-          </div>
-        </a>
-        
       </div>
     </section>
   </main>
@@ -554,38 +530,38 @@ void loop() {
           </p>
           <p class="footer-support">
             <a class="font-excalifont support-link" href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer">
-              Support our work 
+              Support our work
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
             </a>
           </p>
           <p class="footer-meta-desc">
-            An open-source educational repository providing 450+ verified engineering reference architectures, technical presentation slides, system design case studies, and viva defense interview preparation.
+            An open-source educational repository providing curated engineering reference architectures, runnable code, presentation slides, and viva defense preparation.
           </p>
         </div>
 
         <div class="pyq-footer-col">
           <p class="footer-links-heading">Engineering Resources</p>
           <ul class="footer-links-list font-excalifont">
-            <li><a href="index.html" class="footer-link">📚 All 450 Project Blueprints (All Projects)</a></li>
-            <li><a href="../index.html" class="footer-link">📦 Catalog Explorer</a></li>
-            <li><a href="../about.html" class="footer-link">ℹ️ About ForgeProject</a></li>
-            <li><a href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer" class="footer-link">⭐ Star on GitHub</a></li>
+            <li><a href="index.html" class="footer-link">Flagship Engineering Guides</a></li>
+            <li><a href="../index.html" class="footer-link">Interactive Catalog Explorer (450+ Kits)</a></li>
+            <li><a href="../about.html" class="footer-link">About ForgeProject</a></li>
+            <li><a href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer" class="footer-link">Star on GitHub</a></li>
           </ul>
         </div>
 
         <div class="pyq-footer-col">
-          <p class="footer-links-heading">About & Policies</p>
+          <p class="footer-links-heading">About &amp; Policies</p>
           <ul class="footer-links-list font-excalifont">
-            <li><a href="../about.html" class="footer-link">ℹ️ About Us</a></li>
-            <li><a href="../contact.html" class="footer-link">📩 Contact Support</a></li>
-            <li><a href="../privacy.html" class="footer-link">🔒 Privacy Policy</a></li>
-            <li><a href="../terms.html" class="footer-link">📜 Terms of Service & Honor Code</a></li>
+            <li><a href="../about.html" class="footer-link">About Us</a></li>
+            <li><a href="../contact.html" class="footer-link">Contact Support</a></li>
+            <li><a href="../privacy.html" class="footer-link">Privacy Policy</a></li>
+            <li><a href="../terms.html" class="footer-link">Terms of Service &amp; Honor Code</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom-row">
-        <p>Built for <span class="font-excalifont">Students & Engineers</span> • Academic Project Hub</p>
+        <p>Built for <span class="font-excalifont">Students &amp; Engineers</span> • Academic Project Hub</p>
         <div class="footer-legal-links">
           <a href="../about.html">About Us</a>
           <span class="footer-legal-divider">•</span>

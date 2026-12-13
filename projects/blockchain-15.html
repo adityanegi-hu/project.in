@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#0a0e1a">
+  <meta name="theme-color" content="#F3EFE6">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CZX1KYVMT3"></script>
@@ -19,9 +19,9 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7748523184523238"
      crossorigin="anonymous"></script>
 
-  <title>Decentralized Fair Lottery with Chainlink VRF - Architecture, Source Code & Viva Defense | ForgeProject</title>
+  <title>Decentralized Fair Lottery with Chainlink VRF - Architecture, Source Code &amp; Viva Defense | ForgeProject</title>
   <meta name="description"
-    content="Transparent lottery choosing verifiable random winners via Chainlink VRF oracle. Complete verified open-source engineering blueprint including architecture overview, tech stack, system requirements, and viva defense Q&A.">
+    content="Transparent lottery choosing verifiable random winners via Chainlink VRF oracle. Complete engineering architecture guide with runnable source code, setup steps, system trade-offs, and viva defense Q&amp;A.">
   <link rel="canonical" href="https://forgeproject.tech/projects/blockchain-15.html">
   <meta name="robots" content="index, follow">
 
@@ -33,7 +33,7 @@
   <meta property="og:site_name" content="ForgeProject">
   <meta property="og:image" content="https://forgeproject.tech/og-banner.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Decentralized Fair Lottery with Chainlink VRF - Architecture Blueprint">
+  <meta name="twitter:title" content="Decentralized Fair Lottery with Chainlink VRF - Architecture Guide">
   <meta name="twitter:description" content="Transparent lottery choosing verifiable random winners via Chainlink VRF oracle.">
   <meta name="twitter:image" content="https://forgeproject.tech/og-banner.png">
 
@@ -59,12 +59,12 @@
         }
       },
       "author": {
-        "@type": "Organization",
-        "name": "ForgeProject Engineering Research Lab"
+        "@type": "Person",
+        "name": "Aditya Negi"
       },
       "proficiencyLevel": "Medium",
       "keywords": "Solidity, Chainlink VRF, Hardhat, React, Blockchain & Web3",
-      "articleBody": "Decentralized Fair Lottery with Chainlink VRF is a moderately complex and architecturally sound blockchain &amp; web3 project that transparent lottery choosing verifiable random winners via Chainlink VRF oracle. Built with Solidity, Chainlink VRF, Hardhat, React, this implementation demonstrates practical application of Chainlink VRF and Hardhat in solving real-world blockchain &amp; web3 challenges. Designed for 2nd year project students pursuing B.Tech, BCA, B.Sc, the project includes a complete working codebase, architectural documentation, IEEE-format synopsis, and viva defense preparation materials."
+      "articleBody": "On-chain lotteries and raffles cannot use block.timestamp or blockhash(block.number - 1) for randomness: Ethereum validators/miners can bias block timestamps or discard unfavorable blocks (MEV manipulation). This Solidity contract implements a provably fair decentralized lottery powered by Chainlink VRF v2.5 (Verifiable Random Function), which returns a cryptographically verifiable random word alongside an on-chain proof. Crucially, the contract uses a state machine (OPEN -> CALCULATING_WINNER -> OPEN), Checks-Effects-Interactions ordering, and pull/safe call payouts so reentrancy or concurrent entries during VRF fulfillment are impossible."
     },
     {
       "@type": "SoftwareSourceCode",
@@ -80,17 +80,17 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236366f1'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3C/svg%3E">
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23B23A14'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3C/svg%3E">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="../css/styles.css?v=34.4">
-  <link rel="stylesheet" href="../css/legal.css?v=34.4">
-  <link rel="stylesheet" href="../css/project-page.css?v=1.0">
+  <link rel="stylesheet" href="../css/styles.css?v=36.0">
+  <link rel="stylesheet" href="../css/legal.css?v=36.0">
+  <link rel="stylesheet" href="../css/project-page.css?v=2.0">
 
   <!-- Lucide Icons -->
   <script defer src="https://unpkg.com/lucide@latest"></script>
@@ -103,14 +103,14 @@
       <div class="pyq-logo-group">
         <a href="../index.html" class="pyq-logo-link">
           <span class="pyq-logo-title">Forge<span class="pyq-logo-accent">Project</span></span>
-          <span class="pyq-logo-sub">Engineering Reference Architectures & Open-Source Code</span>
+          <span class="pyq-logo-sub">Engineering Reference Architectures &amp; Open-Source Code</span>
         </a>
       </div>
 
       <div class="pyq-header-right">
         <nav class="pyq-nav-links">
           <a href="../index.html" class="pyq-nav-link">Catalog Explorer</a>
-          <a href="index.html" class="pyq-nav-link" style="color: var(--accent-secondary); font-weight: 600;">All Projects</a>
+          <a href="index.html" class="pyq-nav-link" style="color: var(--accent-primary); font-weight: 600;">Flagship Guides</a>
           <a href="../about.html" class="pyq-nav-link">About</a>
           <a href="../contact.html" class="pyq-nav-link">Contact</a>
           <a href="../terms.html" class="pyq-nav-link">Honor Code</a>
@@ -125,9 +125,9 @@
     <nav class="project-breadcrumb" aria-label="breadcrumb">
       <a href="../index.html"><i data-lucide="home" style="width: 14px; height: 14px; vertical-align: middle;"></i> Home</a>
       <span class="crumb-sep">/</span>
-      <a href="index.html">Projects</a>
+      <a href="index.html">Flagship Guides</a>
       <span class="crumb-sep">/</span>
-      <a href="../index.html#/blockchain">Blockchain &amp; Web3</a>
+      <a href="index.html#blockchain">Blockchain &amp; Web3</a>
       <span class="crumb-sep">/</span>
       <span class="current">Decentralized Fair Lottery with Chainlink VRF</span>
     </nav>
@@ -150,13 +150,10 @@
 
       <div class="project-action-bar">
         <a href="../index.html#/blockchain-15" class="btn-launch">
-          <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Launch Interactive Studio & Viewer
+          <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Open in Interactive Viewer
         </a>
         <a href="#architecture" class="btn-anchor">
           <i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Architecture
-        </a>
-        <a href="#specs" class="btn-anchor">
-          <i data-lucide="cpu" style="width: 16px; height: 16px;"></i> Specifications
         </a>
         <a href="#code" class="btn-anchor">
           <i data-lucide="code" style="width: 16px; height: 16px;"></i> Source Code
@@ -167,193 +164,212 @@
       </div>
     </header>
 
-    <!-- Section 1: Executive Summary & Abstract -->
+    <!-- Section 1: Architecture Overview -->
     <section class="project-section" id="architecture">
-      <h2><i data-lucide="file-text" style="color: var(--accent-primary);"></i> 1. Executive Summary & Architecture Overview</h2>
-      <p>Decentralized Fair Lottery with Chainlink VRF is a moderately complex and architecturally sound blockchain &amp; web3 project that transparent lottery choosing verifiable random winners via Chainlink VRF oracle. Built with Solidity, Chainlink VRF, Hardhat, React, this implementation demonstrates practical application of Chainlink VRF and Hardhat in solving real-world blockchain &amp; web3 challenges. Designed for 2nd year project students pursuing B.Tech, BCA, B.Sc, the project includes a complete working codebase, architectural documentation, IEEE-format synopsis, and viva defense preparation materials.</p>
+      <h2><i data-lucide="file-text" style="color: var(--accent-primary);"></i> 1. Architecture Overview &amp; Design Rationale</h2>
+      <p>On-chain lotteries and raffles cannot use block.timestamp or blockhash(block.number - 1) for randomness: Ethereum validators/miners can bias block timestamps or discard unfavorable blocks (MEV manipulation). This Solidity contract implements a provably fair decentralized lottery powered by Chainlink VRF v2.5 (Verifiable Random Function), which returns a cryptographically verifiable random word alongside an on-chain proof.</p><p>Crucially, the contract uses a state machine (OPEN -&gt; CALCULATING_WINNER -&gt; OPEN), Checks-Effects-Interactions ordering, and pull/safe call payouts so reentrancy or concurrent entries during VRF fulfillment are impossible.</p>
     </section>
 
-    <!-- Section 2: Key Engineering Objectives -->
+    <!-- Section 2: Core Technical Objectives -->
     <section class="project-section">
-      <h2><i data-lucide="target" style="color: var(--accent-secondary);"></i> 2. Core Technical Objectives</h2>
+      <h2><i data-lucide="target" style="color: var(--accent-primary);"></i> 2. Core Technical Objectives</h2>
       <ul>
-        <li>Develop a decentralized application that transparent lottery choosing verifiable random winners via Chainlink VRF oracle on the Ethereum blockchain.</li><li>Build a Web3 frontend with wallet connection, transaction signing, real-time event listening, and human-readable status feedback.</li><li>Implement comprehensive smart contract tests covering normal flows, edge cases, access control violations, and gas consumption.</li>
+        <li>Integrate Chainlink VRFConsumerBaseV2Plus to request verifiable off-chain randomness fulfilled with an on-chain cryptographic proof.</li><li>Prevent entries while VRF randomness is pending using an explicit LotteryState enum guard.</li><li>Clear the players array and transition state BEFORE transferring ETH prize funds (Checks-Effects-Interactions pattern).</li><li>Write unit tests in Hardhat mocking VRFCoordinatorV2_5Mock to prove winner fairness and revert invariants.</li>
       </ul>
     </section>
 
-    <!-- Section 3: Problem Statement & Existing System Challenges -->
+    <!-- Section 3: Bottlenecks in Prior Art -->
     <section class="project-section">
-      <h2><i data-lucide="alert-circle" style="color: var(--accent-rose);"></i> 3. Problem Statement & Bottlenecks in Prior Art</h2>
-      <ul><li>Centralized decentralized fair lottery registries are vulnerable to data breaches, forged entries, and jurisdictional censorship that undermine record integrity.</li><li>Current platforms lack interoperability across organizational boundaries, preventing seamless cross-entity verification of shared records.</li><li>Existing governance models concentrate decision-making power without transparent voting mechanisms or stakeholder participation frameworks.</li></ul>
+      <h2><i data-lucide="alert-circle" style="color: var(--accent-primary);"></i> 3. Problem Statement &amp; Bottlenecks in Prior Art</h2>
+      <ul>
+        <li>Using keccak256(abi.encodePacked(block.timestamp, block.prevrandao, players)) is predictable and vulnerable to validator bias on high-value pools.</li><li>Sending ETH via transfer() fails against smart-contract wallets that need &gt;2300 gas in receive(), whereas unguarded call() invites reentrancy.</li><li>Allowing players to enter after VRF request starts skews modulo indexing against the pending pool.</li>
+      </ul>
     </section>
 
-    <!-- Section 4: Proposed Architecture & Key Technical Advantages -->
+    <!-- Section 4: Proposed Architecture & Advantages -->
     <section class="project-section">
-      <h2><i data-lucide="check-circle-2" style="color: var(--accent-emerald);"></i> 4. Proposed Architecture & Engineering Advantages</h2>
-      <ul><li>Gas-optimized Solidity contracts with minimal storage operations, efficient data packing, and batch processing patterns to reduce transaction costs.</li><li>Web3 frontend with MetaMask wallet integration, transaction signing, real-time event subscription, and human-readable transaction status feedback.</li><li>Comprehensive smart contract test suite with unit tests, integration scenarios, edge case coverage, and gas consumption benchmarks using Hardhat.</li></ul>
+      <h2><i data-lucide="check-circle-2" style="color: var(--accent-emerald);"></i> 4. Proposed Architecture &amp; Engineering Advantages</h2>
+      <ul>
+        <li>Cryptographically verifiable Chainlink VRF eliminates miner/admin rigging.</li><li>Strict state machine + zero-reentrancy CEI payout flow protects contract ETH.</li><li>Deterministic Hardhat local mock testing validates full VRF callback lifecycle before testnet deployment.</li>
+      </ul>
     </section>
 
-    <!-- Section 5: System Specifications & Environment Requirements -->
+    <!-- Setup & Verification -->
+    <section class="project-section" id="setup">
+      <h2><i data-lucide="terminal" style="color: var(--accent-primary);"></i> Setup, Build &amp; Verification</h2>
+      <ol>
+        <li>Install Hardhat &amp; Chainlink contracts: npm install --save-dev hardhat @chainlink/contracts</li><li>Compile contract: npx hardhat compile</li><li>Run local VRF mock test suite: npx hardhat test</li>
+      </ol>
+      <h3>Engineering Trade-offs &amp; Edge Cases</h3>
+      <ul>
+        <li>Chainlink VRF introduces a small LINK/native subscription fee and 1–3 block fulfillment latency compared to local PRNGs, which is the unavoidable cost of tamper-proof public randomness.</li><li>Pushing ETH to a single winner via call{} works when a single address wins; for multi-winner prize splits, a pull-payment withdrawal mapping avoids one reverting recipient blocking others.</li>
+      </ul>
+    </section>
+
+    <!-- Section 5: System Specifications -->
     <section class="project-section" id="specs">
-      <h2><i data-lucide="hard-drive" style="color: var(--accent-amber);"></i> 5. System Specifications & Deployment Requirements</h2>
+      <h2><i data-lucide="hard-drive" style="color: var(--accent-amber);"></i> System Specifications &amp; Environment</h2>
       <div class="specs-grid">
         <div class="spec-box">
           <h4><i data-lucide="cpu" style="width: 16px; height: 16px;"></i> Hardware Configuration</h4>
-          <p>PC/Laptop with 8GB+ RAM, Node.js 18+, Hardhat development framework, MetaMask browser extension, and local Ethereum test network</p>
+          <p>4 GB+ RAM</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="terminal" style="width: 16px; height: 16px;"></i> Software & Runtime Environment</h4>
-          <p>Solidity, Chainlink VRF, Hardhat, React with required dependencies installed via npm/yarn, modern IDE or code editor, and Git version control for project management</p>
+          <h4><i data-lucide="terminal" style="width: 16px; height: 16px;"></i> Software &amp; Runtime</h4>
+          <p>Node.js 18+, Hardhat 2.22+, Solidity 0.8.24, @chainlink/contracts</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Target Engineering Disciplines</h4>
+          <h4><i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Target Disciplines</h4>
           <p>B.Tech, BCA, B.Sc • 2nd Year Project</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="activity" style="width: 16px; height: 16px;"></i> Implementation Complexity</h4>
-          <p>Medium Level Implementation</p>
+          <h4><i data-lucide="activity" style="width: 16px; height: 16px;"></i> Complexity Level</h4>
+          <p>Medium Implementation</p>
         </div>
       </div>
     </section>
 
-    <!-- Section 6: Source Code Architecture & File Manifest -->
+    <!-- Section 6: Source Code Architecture -->
     <section class="project-section" id="code">
-      <h2><i data-lucide="folder-code" style="color: var(--accent-purple);"></i> 6. Source Code Architecture & Module Manifest</h2>
-      <p>This project repository is organized into modular files designed for clean separation of concerns, high readability, and rapid local execution:</p>
-      
+      <h2><i data-lucide="folder-code" style="color: var(--accent-primary);"></i> Source Code Architecture &amp; Primary Module</h2>
+      <p>Files included in the reference kit:</p>
+
       <div class="file-manifest-list">
         
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>contracts/ProjectContract.sol</span>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
+            <span>contracts/FairLottery.sol</span>
           </div>
           <span class="file-lang-badge">solidity</span>
         </div>
-        
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/index.html</span>
-          </div>
-          <span class="file-lang-badge">html</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/app.js</span>
-          </div>
-          <span class="file-lang-badge">javascript</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>database/schema.sql</span>
-          </div>
-          <span class="file-lang-badge">sql</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/styles.css</span>
-          </div>
-          <span class="file-lang-badge">css</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
             <span>README.md</span>
           </div>
           <span class="file-lang-badge">markdown</span>
         </div>
-        
       </div>
 
-      <!-- Primary Source Code Preview Block -->
       
       <div class="code-preview-block">
         <div class="code-header">
-          <span>Primary Module: <strong>contracts/ProjectContract.sol</strong></span>
-          <span>Open-Source Implementation</span>
+          <span>Primary Module: <strong>contracts/FairLottery.sol</strong></span>
+          <span>Reference Implementation</span>
         </div>
         <pre><code>// SPDX-License-Identifier: MIT
-pragma solidity ^0.8.20;
+pragma solidity ^0.8.24;
 
-/**
- * @title Decentralized Fair Lottery with Chainlink VRF
- * @notice Academic Level: 2nd Year Project | Degrees: B.Tech, BCA, B.Sc
- */
-contract ProjectContract {
-    address public owner;
-    uint256 public totalTransactions;
+import {VRFConsumerBaseV2Plus} from &quot;@chainlink/contracts/src/v0.8/vrf/dev/VRFConsumerBaseV2Plus.sol&quot;;
+import {VRFV2PlusClient} from &quot;@chainlink/contracts/src/v0.8/vrf/dev/libraries/VRFV2PlusClient.sol&quot;;
 
-    struct LedgerEntry {
-        uint256 id;
-        address sender;
-        string dataPayload;
-        uint256 timestamp;
+contract FairLottery is VRFConsumerBaseV2Plus {
+    enum LotteryState { OPEN, CALCULATING }
+
+    uint256 public immutable entranceFee;
+    uint256 private immutable s_subscriptionId;
+    bytes32 private immutable s_keyHash;
+    uint32 private constant CALLBACK_GAS_LIMIT = 150_000;
+
+    LotteryState public s_state = LotteryState.OPEN;
+    address payable[] public s_players;
+    address public s_recentWinner;
+
+    event LotteryEntered(address indexed player);
+    event WinnerRequested(uint256 indexed requestId);
+    event WinnerPicked(address indexed winner, uint256 prize);
+
+    constructor(
+        address vrfCoordinator,
+        uint256 subscriptionId,
+        bytes32 keyHash,
+        uint256 _entranceFee
+    ) VRFConsumerBaseV2Plus(vrfCoordinator) {
+        s_subscriptionId = subscriptionId;
+        s_keyHash = keyHash;
+        entranceFee = _entranceFee;
     }
 
-    mapping(uint256 =&gt; LedgerEntry) public ledger;
-    event EntryRecorded(uint256 indexed id, address indexed sender, string dataPayload);
-
-    constructor() {
-        owner = msg.sender;
+    function enter() external payable {
+        require(s_state == LotteryState.OPEN, &quot;Lottery not open&quot;);
+        require(msg.value &gt;= entranceFee, &quot;Insufficient entrance fee&quot;);
+        s_players.push(payable(msg.sender));
+        emit LotteryEntered(msg.sender);
     }
 
-    function recordEntry(string memory _payload) public returns (uint256) {
-        totalTransactions++;
-        ledger[totalTransactions] = LedgerEntry(totalTransactions, msg.sender, _payload, block.timestamp);
-        emit EntryRecorded(totalTransactions, msg.sender, _payload);
-        return totalTransactions;
+    function requestWinner() external onlyOwner returns (uint256 requestId) {
+        require(s_state == LotteryState.OPEN, &quot;Already calculating&quot;);
+        require(s_players.length &gt; 0, &quot;No players&quot;);
+        s_state = LotteryState.CALCULATING;
+
+        requestId = s_vrfCoordinator.requestRandomWords(
+            VRFV2PlusClient.RandomWordsRequest({
+                keyHash: s_keyHash,
+                subId: s_subscriptionId,
+                requestConfirmations: 3,
+                callbackGasLimit: CALLBACK_GAS_LIMIT,
+                numWords: 1,
+                extraArgs: VRFV2PlusClient._argsToBytes(VRFV2PlusClient.ExtraArgsV1({nativePayment: false}))
+            })
+        );
+        emit WinnerRequested(requestId);
+    }
+
+    function fulfillRandomWords(uint256, uint256[] calldata randomWords) internal override {
+        uint256 winnerIdx = randomWords[0] % s_players.length;
+        address payable winner = s_players[winnerIdx];
+        uint256 prize = address(this).balance;
+
+        // Effects before Interactions (CEI) prevents reentrancy
+        s_recentWinner = winner;
+        delete s_players;
+        s_state = LotteryState.OPEN;
+        emit WinnerPicked(winner, prize);
+
+        (bool ok, ) = winner.call{value: prize}(&quot;&quot;);
+        require(ok, &quot;Prize transfer failed&quot;);
     }
 }</code></pre>
       </div>
       
     </section>
 
-    <!-- Section 7: Viva-Voce Technical Defense & Interview Preparation -->
+    <!-- Section 7: Viva-Voce Technical Defense -->
     <section class="project-section" id="viva">
-      <h2><i data-lucide="help-circle" style="color: var(--accent-secondary);"></i> 7. Viva-Voce Defense Q&A & Technical Discussion</h2>
-      <p>Prepare for comprehensive technical reviews, capstone defenses, and engineering viva examinations with these examiner-curated questions and authoritative architectural answers:</p>
-      
+      <h2><i data-lucide="help-circle" style="color: var(--accent-primary);"></i> Viva-Voce Defense Q&amp;A</h2>
+      <p>Technical defense questions focusing on design choices, failure modes, and architectural trade-offs:</p>
+
       <div class="viva-card-list">
         
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q1.</span>
-            <span>What is the primary objective of Decentralized Fair Lottery with Chainlink VRF and what real-world problem does it solve?</span>
+            <span>Why is keccak256(block.timestamp, block.prevrandao) unsafe for high-stakes Ethereum lotteries?</span>
           </div>
-          <p class="viva-answer">The primary objective of Decentralized Fair Lottery with Chainlink VRF is to transparent lottery choosing verifiable random winners via Chainlink VRF oracle. This addresses a real-world need in blockchain &amp; web3 where decentralized fair lottery processes are often handled manually or with outdated tools. Our system uses Solidity, Chainlink VRF, Hardhat, React to provide an automated, reliable, and efficient solution that can be deployed in practical scenarios.</p>
+          <p class="viva-answer">Block proposers/validators know the block metadata before publishing and can manipulate timestamps or withhold blocks (MEV) to bias outcomes. Chainlink VRF produces randomness using a secret oracle key and proves correctness on-chain before fulfillRandomWords runs.</p>
         </div>
-        
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q2.</span>
-            <span>Why did you choose Solidity over other alternatives for this project?</span>
+            <span>Why must s_players be cleared and s_state reset to OPEN BEFORE calling winner.call{value: prize}(&#x27;&#x27;)?</span>
           </div>
-          <p class="viva-answer">We chose Solidity as the primary technology because it offers blockchain-native smart contract execution with EVM compatibility that aligns with the requirements of this blockchain &amp; web3 project. Specifically, Chainlink VRF was selected for its decentralized execution and immutable state management, making the overall stack optimal for building a medium-level 2nd year project implementation.</p>
+          <p class="viva-answer">If the winning address is a malicious smart contract whose receive() fallback re-enters the lottery before state is updated, it could exploit stale state. Updating all state first follows Checks-Effects-Interactions.</p>
         </div>
-        
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q3.</span>
-            <span>How did you test and validate the system against edge cases and exceptions?</span>
+            <span>Why prefer winner.call{value: prize}(&#x27;&#x27;) over winner.transfer(prize)?</span>
           </div>
-          <p class="viva-answer">We validated the system through multiple testing layers: unit tests for individual contract functions, access control modifiers, and event emissions; integration tests verifying the interaction between smart contracts, Web3 frontend, and blockchain events; and boundary testing with malformed inputs, edge cases, and stress conditions to ensure robust error handling throughout the application.</p>
+          <p class="viva-answer">transfer() forwards a hardcoded 2300 gas stipend, which breaks payouts to multisig/smart-contract wallets (like Safe) whose fallback logic needs more than 2300 gas.</p>
         </div>
-        
       </div>
     </section>
 
     <!-- Section 8: Presentation Deck Outline -->
     <section class="project-section">
-      <h2><i data-lucide="presentation" style="color: var(--accent-primary);"></i> 8. 10-Slide Architectural Presentation Outline</h2>
-      <p>This project features a structured 10-slide architectural deck ready for interactive walkthroughs in the in-browser presentation studio:</p>
+      <h2><i data-lucide="presentation" style="color: var(--accent-primary);"></i> 10-Slide Architectural Presentation Outline</h2>
+      <p>Structured walkthrough ready to preview or customize inside the browser Presentation Studio:</p>
       <div class="slides-grid">
         
         <div class="slide-mini-card">
@@ -362,113 +378,102 @@ contract ProjectContract {
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
           <div class="slide-mini-title">Decentralized Fair Lottery with Chainlink VRF</div>
-          <p class="slide-mini-desc">Respected examiners, today we present our project: Decentralized Fair Lottery with Chainlink VRF.</p>
+          <p class="slide-mini-desc">Tamper-proof randomness, CEI payouts, and Hardhat testing</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 02</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Problem Statement &amp; Motivation</div>
-          <p class="slide-mini-desc">Emphasize the problem statement and motivation.</p>
+          <div class="slide-mini-title">The On-Chain Randomness Problem</div>
+          <p class="slide-mini-desc">Why deterministic EVMs cannot generate secret entropy natively</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 03</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Literature Review &amp; Comparison</div>
-          <p class="slide-mini-desc">Highlight architectural advantages over existing approaches.</p>
+          <div class="slide-mini-title">Why blockhash/timestamp Fail</div>
+          <p class="slide-mini-desc">Validator MEV manipulation and predictable pseudo-random exploits</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 04</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">System Architecture &amp; Data Flow</div>
-          <p class="slide-mini-desc">Walk the committee through the 5 execution stages.</p>
+          <div class="slide-mini-title">Chainlink VRF v2.5 Flow</div>
+          <p class="slide-mini-desc">Request -&gt; Off-chain proof generation -&gt; On-chain fulfillRandomWords</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 05</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Technology Stack &amp; Specs</div>
-          <p class="slide-mini-desc">Justify why these specific tools were chosen.</p>
+          <div class="slide-mini-title">Contract State Machine</div>
+          <p class="slide-mini-desc">Locking entries during CALCULATING state to preserve fair index bounds</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 06</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Core Modules &amp; Methodology</div>
-          <p class="slide-mini-desc">Explain module synchronization and data flow.</p>
+          <div class="slide-mini-title">Reentrancy Defense (CEI)</div>
+          <p class="slide-mini-desc">Resetting s_players and emitting events prior to ETH call{}</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 07</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Experimental Results &amp; Validation</div>
-          <p class="slide-mini-desc">Present empirical metrics and benchmarks.</p>
+          <div class="slide-mini-title">Gas &amp; Stipend Design</div>
+          <p class="slide-mini-desc">Why call{} replaces transfer() for smart-contract wallet compatibility</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 08</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Live Demonstration Walkthrough</div>
-          <p class="slide-mini-desc">Demonstrate the working project live.</p>
+          <div class="slide-mini-title">Local Mock Verification</div>
+          <p class="slide-mini-desc">Simulating VRFCoordinatorV2_5Mock callbacks inside Hardhat tests</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 09</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Future Scope &amp; Enhancements</div>
-          <p class="slide-mini-desc">Explain future roadmap and scalability.</p>
+          <div class="slide-mini-title">Event Indexing &amp; Frontend</div>
+          <p class="slide-mini-desc">Listening to WinnerPicked logs cleanly in React/ethers.js</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 10</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Conclusion &amp; Examiner Defense Q&amp;A</div>
-          <p class="slide-mini-desc">Conclude and invite questions.</p>
+          <div class="slide-mini-title">Future Scope</div>
+          <p class="slide-mini-desc">Chainlink Automation cron triggers and pull-based multi-prize splits</p>
         </div>
-        
       </div>
     </section>
 
-    <!-- Section 9: Academic Integrity & Fair-Use Notice -->
+    <!-- Section 9: Academic Integrity -->
     <section class="project-section">
-      <h2><i data-lucide="shield-check" style="color: var(--accent-emerald);"></i> 9. Academic Integrity & Educational Fair-Use Policy</h2>
+      <h2><i data-lucide="shield-check" style="color: var(--accent-emerald);"></i> Academic Integrity &amp; Fair-Use Policy</h2>
       <div class="legal-callout-box callout-amber" style="margin-top: 0.5rem;">
         <div class="legal-callout-title">
           <i data-lucide="alert-triangle" style="width: 18px; height: 18px; color: var(--accent-amber);"></i>
-          Educational Resource & Honor Code Notice
+          Educational Resource &amp; Honor Code Notice
         </div>
         <p>
-          This project architecture blueprint and its accompanying source implementations are provided strictly as <strong>open educational resources</strong> under the MIT License. They are intended for self-study, reference implementation, and viva interview rehearsal.
-          <br><br>
-          <strong>Notice:</strong> ForgeProject prohibits the uncredited or direct submission of these materials as original student coursework. Users are expected to study the architectural patterns, experiment with algorithms, and build original, independent solutions in accordance with institutional academic integrity policies.
+          This architecture guide and its accompanying source code are provided strictly as <strong>open educational resources</strong> under the MIT License for self-study, system design analysis, and viva rehearsal.
+          Direct uncredited submission as original coursework is prohibited.
         </p>
       </div>
     </section>
 
-    <!-- Section 10: Related Projects in Same Domain -->
+    <!-- Section 10: Related Flagship Guides -->
     <section class="project-section">
-      <h2><i data-lucide="grid" style="color: var(--accent-secondary);"></i> 10. Related Blockchain &amp; Web3 Project Blueprints</h2>
-      <p>Explore other verified open-source engineering implementations in the same domain:</p>
+      <h2><i data-lucide="grid" style="color: var(--accent-primary);"></i> Related Flagship Architecture Guides</h2>
+      <p>Continue exploring verified deep-dive guides across our curated library:</p>
       <div class="related-grid">
         
         <a href="blockchain-01.html" class="related-card">
@@ -478,32 +483,29 @@ contract ProjectContract {
           </div>
           <div class="related-footer">
             <span>Easy</span>
-            <span>Explore Blueprint →</span>
+            <span>Read Architecture Guide →</span>
           </div>
         </a>
-        
-        <a href="blockchain-02.html" class="related-card">
+        <a href="blockchain-27.html" class="related-card">
           <div>
-            <div class="related-title">Simple Hash Pointer &amp; Block Structure Simulator</div>
-            <p class="related-tagline">Inspects block tampering and shows how altering past data breaks hash pointers.</p>
+            <div class="related-title">NFT Marketplace for Digital Art with IPFS Storage</div>
+            <p class="related-tagline">Mint, buy, sell, and auction ERC-721 digital collectibles with IPFS metadata.</p>
+          </div>
+          <div class="related-footer">
+            <span>Hard</span>
+            <span>Read Architecture Guide →</span>
+          </div>
+        </a>
+        <a href="ai-ml-01.html" class="related-card">
+          <div>
+            <div class="related-title">Spam SMS &amp; Email Filter with Naive Bayes</div>
+            <p class="related-tagline">Classifies spam versus ham messages with TF-IDF vectorization and Naive Bayes.</p>
           </div>
           <div class="related-footer">
             <span>Easy</span>
-            <span>Explore Blueprint →</span>
+            <span>Read Architecture Guide →</span>
           </div>
         </a>
-        
-        <a href="blockchain-03.html" class="related-card">
-          <div>
-            <div class="related-title">Public-Private Key Pair Generator &amp; Signature Verifier</div>
-            <p class="related-tagline">Generates ECDSA key pairs and signs digital messages with verification tools.</p>
-          </div>
-          <div class="related-footer">
-            <span>Easy</span>
-            <span>Explore Blueprint →</span>
-          </div>
-        </a>
-        
       </div>
     </section>
   </main>
@@ -518,38 +520,38 @@ contract ProjectContract {
           </p>
           <p class="footer-support">
             <a class="font-excalifont support-link" href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer">
-              Support our work 
+              Support our work
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
             </a>
           </p>
           <p class="footer-meta-desc">
-            An open-source educational repository providing 450+ verified engineering reference architectures, technical presentation slides, system design case studies, and viva defense interview preparation.
+            An open-source educational repository providing curated engineering reference architectures, runnable code, presentation slides, and viva defense preparation.
           </p>
         </div>
 
         <div class="pyq-footer-col">
           <p class="footer-links-heading">Engineering Resources</p>
           <ul class="footer-links-list font-excalifont">
-            <li><a href="index.html" class="footer-link">📚 All 450 Project Blueprints (All Projects)</a></li>
-            <li><a href="../index.html" class="footer-link">📦 Catalog Explorer</a></li>
-            <li><a href="../about.html" class="footer-link">ℹ️ About ForgeProject</a></li>
-            <li><a href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer" class="footer-link">⭐ Star on GitHub</a></li>
+            <li><a href="index.html" class="footer-link">Flagship Engineering Guides</a></li>
+            <li><a href="../index.html" class="footer-link">Interactive Catalog Explorer (450+ Kits)</a></li>
+            <li><a href="../about.html" class="footer-link">About ForgeProject</a></li>
+            <li><a href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer" class="footer-link">Star on GitHub</a></li>
           </ul>
         </div>
 
         <div class="pyq-footer-col">
-          <p class="footer-links-heading">About & Policies</p>
+          <p class="footer-links-heading">About &amp; Policies</p>
           <ul class="footer-links-list font-excalifont">
-            <li><a href="../about.html" class="footer-link">ℹ️ About Us</a></li>
-            <li><a href="../contact.html" class="footer-link">📩 Contact Support</a></li>
-            <li><a href="../privacy.html" class="footer-link">🔒 Privacy Policy</a></li>
-            <li><a href="../terms.html" class="footer-link">📜 Terms of Service & Honor Code</a></li>
+            <li><a href="../about.html" class="footer-link">About Us</a></li>
+            <li><a href="../contact.html" class="footer-link">Contact Support</a></li>
+            <li><a href="../privacy.html" class="footer-link">Privacy Policy</a></li>
+            <li><a href="../terms.html" class="footer-link">Terms of Service &amp; Honor Code</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom-row">
-        <p>Built for <span class="font-excalifont">Students & Engineers</span> • Academic Project Hub</p>
+        <p>Built for <span class="font-excalifont">Students &amp; Engineers</span> • Academic Project Hub</p>
         <div class="footer-legal-links">
           <a href="../about.html">About Us</a>
           <span class="footer-legal-divider">•</span>

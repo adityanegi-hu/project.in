@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#0a0e1a">
+  <meta name="theme-color" content="#F3EFE6">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CZX1KYVMT3"></script>
@@ -19,9 +19,9 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7748523184523238"
      crossorigin="anonymous"></script>
 
-  <title>Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8) - Architecture, Source Code & Viva Defense | ForgeProject</title>
+  <title>Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8) - Architecture, Source Code &amp; Viva Defense | ForgeProject</title>
   <meta name="description"
-    content="Real-time road lane segmentation and vehicle bounding-box tracking. Complete verified open-source engineering blueprint including architecture overview, tech stack, system requirements, and viva defense Q&A.">
+    content="Real-time road lane segmentation and vehicle bounding-box tracking. Complete engineering architecture guide with runnable source code, setup steps, system trade-offs, and viva defense Q&amp;A.">
   <link rel="canonical" href="https://forgeproject.tech/projects/ai-ml-27.html">
   <meta name="robots" content="index, follow">
 
@@ -33,7 +33,7 @@
   <meta property="og:site_name" content="ForgeProject">
   <meta property="og:image" content="https://forgeproject.tech/og-banner.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8) - Architecture Blueprint">
+  <meta name="twitter:title" content="Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8) - Architecture Guide">
   <meta name="twitter:description" content="Real-time road lane segmentation and vehicle bounding-box tracking.">
   <meta name="twitter:image" content="https://forgeproject.tech/og-banner.png">
 
@@ -59,12 +59,12 @@
         }
       },
       "author": {
-        "@type": "Organization",
-        "name": "ForgeProject Engineering Research Lab"
+        "@type": "Person",
+        "name": "Aditya Negi"
       },
       "proficiencyLevel": "Hard",
       "keywords": "Python, YOLOv8, OpenCV, DeepSORT, AI & Machine Learning",
-      "articleBody": "Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8) is an advanced and technically demanding ai &amp; machine learning project that real-time road lane segmentation and vehicle bounding-box tracking. Built with Python, YOLOv8, OpenCV, DeepSORT, this implementation demonstrates practical application of YOLOv8 and OpenCV in solving real-world ai &amp; machine learning challenges. Designed for 3rd year project students pursuing B.Tech, BCA, B.Sc, the project includes a complete working codebase, architectural documentation, IEEE-format synopsis, and viva defense preparation materials."
+      "articleBody": "Autonomous driver-assistance perception requires two complementary spatial tasks in every video frame: estimating ego-lane geometry on the road surface and tracking dynamic road participants (vehicles, pedestrians, cyclists) across consecutive frames with persistent IDs. This pipeline pairs classical bird's-eye-view perspective warping and sliding-window polynomial lane fitting in OpenCV with YOLOv8 object detection and IoU/Kalman multi-object tracking. Running lane segmentation and object detection on the same frame lets the system compute real-time lateral lane offset (in meters) and filter bounding boxes by whether a detected vehicle sits inside the ego-driving corridor\u2014dramatically reducing false forward-collision warnings on adjacent highway lanes."
     },
     {
       "@type": "SoftwareSourceCode",
@@ -80,17 +80,17 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236366f1'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3C/svg%3E">
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23B23A14'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3C/svg%3E">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="../css/styles.css?v=34.4">
-  <link rel="stylesheet" href="../css/legal.css?v=34.4">
-  <link rel="stylesheet" href="../css/project-page.css?v=1.0">
+  <link rel="stylesheet" href="../css/styles.css?v=36.0">
+  <link rel="stylesheet" href="../css/legal.css?v=36.0">
+  <link rel="stylesheet" href="../css/project-page.css?v=2.0">
 
   <!-- Lucide Icons -->
   <script defer src="https://unpkg.com/lucide@latest"></script>
@@ -103,14 +103,14 @@
       <div class="pyq-logo-group">
         <a href="../index.html" class="pyq-logo-link">
           <span class="pyq-logo-title">Forge<span class="pyq-logo-accent">Project</span></span>
-          <span class="pyq-logo-sub">Engineering Reference Architectures & Open-Source Code</span>
+          <span class="pyq-logo-sub">Engineering Reference Architectures &amp; Open-Source Code</span>
         </a>
       </div>
 
       <div class="pyq-header-right">
         <nav class="pyq-nav-links">
           <a href="../index.html" class="pyq-nav-link">Catalog Explorer</a>
-          <a href="index.html" class="pyq-nav-link" style="color: var(--accent-secondary); font-weight: 600;">All Projects</a>
+          <a href="index.html" class="pyq-nav-link" style="color: var(--accent-primary); font-weight: 600;">Flagship Guides</a>
           <a href="../about.html" class="pyq-nav-link">About</a>
           <a href="../contact.html" class="pyq-nav-link">Contact</a>
           <a href="../terms.html" class="pyq-nav-link">Honor Code</a>
@@ -125,9 +125,9 @@
     <nav class="project-breadcrumb" aria-label="breadcrumb">
       <a href="../index.html"><i data-lucide="home" style="width: 14px; height: 14px; vertical-align: middle;"></i> Home</a>
       <span class="crumb-sep">/</span>
-      <a href="index.html">Projects</a>
+      <a href="index.html">Flagship Guides</a>
       <span class="crumb-sep">/</span>
-      <a href="../index.html#/ai-ml">AI &amp; Machine Learning</a>
+      <a href="index.html#ai-ml">AI &amp; Machine Learning</a>
       <span class="crumb-sep">/</span>
       <span class="current">Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8)</span>
     </nav>
@@ -150,13 +150,10 @@
 
       <div class="project-action-bar">
         <a href="../index.html#/ai-ml-27" class="btn-launch">
-          <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Launch Interactive Studio & Viewer
+          <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Open in Interactive Viewer
         </a>
         <a href="#architecture" class="btn-anchor">
           <i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Architecture
-        </a>
-        <a href="#specs" class="btn-anchor">
-          <i data-lucide="cpu" style="width: 16px; height: 16px;"></i> Specifications
         </a>
         <a href="#code" class="btn-anchor">
           <i data-lucide="code" style="width: 16px; height: 16px;"></i> Source Code
@@ -167,249 +164,227 @@
       </div>
     </header>
 
-    <!-- Section 1: Executive Summary & Abstract -->
+    <!-- Section 1: Architecture Overview -->
     <section class="project-section" id="architecture">
-      <h2><i data-lucide="file-text" style="color: var(--accent-primary);"></i> 1. Executive Summary & Architecture Overview</h2>
-      <p>Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8) is an advanced and technically demanding ai &amp; machine learning project that real-time road lane segmentation and vehicle bounding-box tracking. Built with Python, YOLOv8, OpenCV, DeepSORT, this implementation demonstrates practical application of YOLOv8 and OpenCV in solving real-world ai &amp; machine learning challenges. Designed for 3rd year project students pursuing B.Tech, BCA, B.Sc, the project includes a complete working codebase, architectural documentation, IEEE-format synopsis, and viva defense preparation materials.</p>
+      <h2><i data-lucide="file-text" style="color: var(--accent-primary);"></i> 1. Architecture Overview &amp; Design Rationale</h2>
+      <p>Autonomous driver-assistance perception requires two complementary spatial tasks in every video frame: estimating ego-lane geometry on the road surface and tracking dynamic road participants (vehicles, pedestrians, cyclists) across consecutive frames with persistent IDs. This pipeline pairs classical bird&#x27;s-eye-view perspective warping and sliding-window polynomial lane fitting in OpenCV with YOLOv8 object detection and IoU/Kalman multi-object tracking.</p><p>Running lane segmentation and object detection on the same frame lets the system compute real-time lateral lane offset (in meters) and filter bounding boxes by whether a detected vehicle sits inside the ego-driving corridor—dramatically reducing false forward-collision warnings on adjacent highway lanes.</p>
     </section>
 
-    <!-- Section 2: Key Engineering Objectives -->
+    <!-- Section 2: Core Technical Objectives -->
     <section class="project-section">
-      <h2><i data-lucide="target" style="color: var(--accent-secondary);"></i> 2. Core Technical Objectives</h2>
+      <h2><i data-lucide="target" style="color: var(--accent-primary);"></i> 2. Core Technical Objectives</h2>
       <ul>
-        <li>Implement a hard-level Python solution that real-time road lane segmentation and vehicle bounding-box tracking with measurable accuracy metrics.</li><li>Build a clean inference pipeline with data preprocessing, model prediction, and result visualization using OpenCV.</li><li>Design and train a YOLOv8-based model with proper train-test splitting, cross-validation, and hyperparameter optimization.</li>
+        <li>Transform front-facing dashcam frames into an inverse perspective (bird&#x27;s-eye) view to fit second-degree lane boundary polynomials x = ay^2 + by + c.</li><li>Detect vehicles, pedestrians, and cyclists per frame using Ultralytics YOLOv8n/s with confidence and NMS filtering.</li><li>Maintain consistent track IDs across temporary occlusions via Kalman-filtered bounding-box association.</li><li>Fuse lane corridor geometry and object centroids to flag in-lane hazards and estimate lateral drift.</li>
       </ul>
     </section>
 
-    <!-- Section 3: Problem Statement & Existing System Challenges -->
+    <!-- Section 3: Bottlenecks in Prior Art -->
     <section class="project-section">
-      <h2><i data-lucide="alert-circle" style="color: var(--accent-rose);"></i> 3. Problem Statement & Bottlenecks in Prior Art</h2>
-      <ul><li>Manual analysis of autonomous vehicle lane detection data is time-consuming, error-prone, and cannot scale to handle the volume and velocity of modern data streams.</li><li>Existing tools fail to provide end-to-end pipelines from raw data ingestion through model training to deployment-ready inference APIs.</li><li>Lack of proper evaluation metrics, confusion matrix analysis, and ROC curve visualization makes it impossible to objectively assess model quality.</li></ul>
+      <h2><i data-lucide="alert-circle" style="color: var(--accent-primary);"></i> 3. Problem Statement &amp; Bottlenecks in Prior Art</h2>
+      <ul>
+        <li>Raw Canny + Hough line transforms fail on curved highway ramps because straight-line segments cannot model road curvature.</li><li>Frame-by-frame object detection flickers IDs on every occlusion, making speed or time-to-collision estimation impossible.</li><li>Thresholding only RGB brightness breaks down when asphalt shifts from dark wet tarmac to bright concrete bridges.</li>
+      </ul>
     </section>
 
-    <!-- Section 4: Proposed Architecture & Key Technical Advantages -->
+    <!-- Section 4: Proposed Architecture & Advantages -->
     <section class="project-section">
-      <h2><i data-lucide="check-circle-2" style="color: var(--accent-emerald);"></i> 4. Proposed Architecture & Engineering Advantages</h2>
-      <ul><li>Automated end-to-end ML pipeline from data ingestion, preprocessing, and feature engineering through model training, validation, and inference API deployment.</li><li>Comprehensive model evaluation with accuracy, precision, recall, F1-score, confusion matrix, and ROC-AUC metrics for objective performance benchmarking.</li><li>Clean modular architecture separating data access, model logic, and presentation layers for independent testing and iterative improvement.</li></ul>
+      <h2><i data-lucide="check-circle-2" style="color: var(--accent-emerald);"></i> 4. Proposed Architecture &amp; Engineering Advantages</h2>
+      <ul>
+        <li>HLS S-channel + Sobel X-gradient thresholding cleanly isolates yellow/white lane paint across concrete and shadow transitions.</li><li>Sliding-window histogram search followed by temporal EMA smoothing eliminates jitter in fitted lane polynomials.</li><li>Decoupled YOLO detection + tracker state allows swapping lightweight YOLOv8n for TensorRT engines without rewriting lane logic.</li>
+      </ul>
     </section>
 
-    <!-- Section 5: System Specifications & Environment Requirements -->
+    <!-- Setup & Verification -->
+    <section class="project-section" id="setup">
+      <h2><i data-lucide="terminal" style="color: var(--accent-primary);"></i> Setup, Build &amp; Verification</h2>
+      <ol>
+        <li>Install dependencies: pip install ultralytics opencv-python numpy</li><li><code>Place a 720p/1080p dashcam MP4 sample at data/highway.mp4</code></li><li><code>Calibrate the 4 trapezoid source points in lane_detector.py if camera mounting angle differs</code></li><li><code>Run python pipeline.py --source data/highway.mp4 --weights yolov8n.pt to render annotated output video</code></li>
+      </ol>
+      <h3>Engineering Trade-offs &amp; Edge Cases</h3>
+      <ul>
+        <li>Fixed homography warp assumes a mostly planar road ahead; steep hills alter vanishing-point geometry unless dynamically adjusted from horizon estimation.</li><li>YOLOv8n runs at ~45+ FPS on laptop GPUs but drops to ~8–12 FPS on pure CPU unless exported to ONNX Runtime or OpenVINO.</li><li>Simple IoU tracking is fast and dependency-light, whereas full DeepSORT appearance embeddings better survive multi-second truck occlusions.</li>
+      </ul>
+    </section>
+
+    <!-- Section 5: System Specifications -->
     <section class="project-section" id="specs">
-      <h2><i data-lucide="hard-drive" style="color: var(--accent-amber);"></i> 5. System Specifications & Deployment Requirements</h2>
+      <h2><i data-lucide="hard-drive" style="color: var(--accent-amber);"></i> System Specifications &amp; Environment</h2>
       <div class="specs-grid">
         <div class="spec-box">
           <h4><i data-lucide="cpu" style="width: 16px; height: 16px;"></i> Hardware Configuration</h4>
-          <p>PC/Laptop with 8GB+ RAM (16GB recommended for large dataset training), Python 3.8+ runtime, GPU with CUDA support recommended for deep learning workloads</p>
+          <p>8 GB+ RAM; CUDA GPU (GTX 1650 / RTX 3050+) recommended for real-time 30 FPS inference</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="terminal" style="width: 16px; height: 16px;"></i> Software & Runtime Environment</h4>
-          <p>Python, YOLOv8, OpenCV, DeepSORT with required dependencies installed via pip/conda, modern IDE or code editor, and Git version control for project management</p>
+          <h4><i data-lucide="terminal" style="width: 16px; height: 16px;"></i> Software &amp; Runtime</h4>
+          <p>Python 3.10+, Ultralytics YOLOv8, OpenCV 4.9+, NumPy</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Target Engineering Disciplines</h4>
+          <h4><i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Target Disciplines</h4>
           <p>B.Tech, BCA, B.Sc • 3rd Year Project</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="activity" style="width: 16px; height: 16px;"></i> Implementation Complexity</h4>
-          <p>Hard Level Implementation</p>
+          <h4><i data-lucide="activity" style="width: 16px; height: 16px;"></i> Complexity Level</h4>
+          <p>Hard Implementation</p>
         </div>
       </div>
     </section>
 
-    <!-- Section 6: Source Code Architecture & File Manifest -->
+    <!-- Section 6: Source Code Architecture -->
     <section class="project-section" id="code">
-      <h2><i data-lucide="folder-code" style="color: var(--accent-purple);"></i> 6. Source Code Architecture & Module Manifest</h2>
-      <p>This project repository is organized into modular files designed for clean separation of concerns, high readability, and rapid local execution:</p>
-      
+      <h2><i data-lucide="folder-code" style="color: var(--accent-primary);"></i> Source Code Architecture &amp; Primary Module</h2>
+      <p>Files included in the reference kit:</p>
+
       <div class="file-manifest-list">
         
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>backend/app.py</span>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
+            <span>lane_detector.py</span>
           </div>
           <span class="file-lang-badge">python</span>
         </div>
-        
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/index.html</span>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
+            <span>pipeline.py</span>
           </div>
-          <span class="file-lang-badge">html</span>
+          <span class="file-lang-badge">python</span>
         </div>
-        
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/app.js</span>
-          </div>
-          <span class="file-lang-badge">javascript</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>database/schema.sql</span>
-          </div>
-          <span class="file-lang-badge">sql</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
             <span>requirements.txt</span>
           </div>
           <span class="file-lang-badge">text</span>
         </div>
-        
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/styles.css</span>
-          </div>
-          <span class="file-lang-badge">css</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
             <span>README.md</span>
           </div>
           <span class="file-lang-badge">markdown</span>
         </div>
-        
       </div>
 
-      <!-- Primary Source Code Preview Block -->
       
       <div class="code-preview-block">
         <div class="code-header">
-          <span>Primary Module: <strong>backend/app.py</strong></span>
-          <span>Open-Source Implementation</span>
+          <span>Primary Module: <strong>lane_detector.py</strong></span>
+          <span>Reference Implementation</span>
         </div>
-        <pre><code># ===================================================================
-# Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8) - Model Inference &amp; API Service
-# Academic Level: 3rd Year Project | Degrees: B.Tech, BCA, B.Sc
-# ===================================================================
-from fastapi import FastAPI, HTTPException
-from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel, Field
+        <pre><code>import cv2
 import numpy as np
-import time
 
-app = FastAPI(title=&quot;Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8)&quot;, version=&quot;1.0.0&quot;, description=&quot;Production Model Inference API&quot;)
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=[&quot;*&quot;],
-    allow_credentials=True,
-    allow_methods=[&quot;*&quot;],
-    allow_headers=[&quot;*&quot;],
-)
+class PolynomialLaneDetector:
+    &quot;&quot;&quot;Bird&#x27;s-eye perspective lane detector using HLS + Sobel gradients and 2nd-order polyfit.&quot;&quot;&quot;
 
-class InferenceRequest(BaseModel):
-    features: list[float] = Field(..., description=&quot;Numerical feature inputs for model prediction&quot;)
-    threshold: float = Field(0.5, ge=0.0, le=1.0, description=&quot;Decision probability threshold&quot;)
+    def __init__(self, width: int = 1280, height: int = 720):
+        self.w, self.h = width, height
+        src = np.float32([[560, 460], [720, 460], [1080, 680], [220, 680]])
+        dst = np.float32([[320, 0], [960, 0], [960, 720], [320, 720]])
+        self.M = cv2.getPerspectiveTransform(src, dst)
+        self.Minv = cv2.getPerspectiveTransform(dst, src)
 
-class InferenceResponse(BaseModel):
-    project: str
-    prediction_label: str
-    confidence_score: float
-    probability: float
-    latency_ms: float
-    status: str
+    @staticmethod
+    def binary_lane_mask(frame: np.ndarray) -&gt; np.ndarray:
+        hls = cv2.cvtColor(frame, cv2.COLOR_BGR2HLS)
+        l_ch, s_ch = hls[:, :, 1], hls[:, :, 2]
+        sobelx = np.abs(cv2.Sobel(l_ch, cv2.CV_64F, 1, 0, ksize=3))
+        scaled_sobel = np.uint8(255 * sobelx / (np.max(sobelx) + 1e-6))
+        grad_mask = (scaled_sobel &gt;= 25) &amp; (scaled_sobel &lt;= 150)
+        sat_mask = (s_ch &gt;= 140) &amp; (l_ch &gt;= 90)
+        white_mask = l_ch &gt;= 200
+        return np.uint8((grad_mask | sat_mask | white_mask) * 255)
 
-@app.get(&quot;/&quot;)
-def health_check():
-    return {
-        &quot;project&quot;: &quot;Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8)&quot;,
-        &quot;domain&quot;: &quot;AI &amp; Machine Learning&quot;,
-        &quot;status&quot;: &quot;ONLINE&quot;,
-        &quot;supported_features&quot;: 4,
-        &quot;academic_year&quot;: &quot;3rd Year Project&quot;
-    }
+    def detect(self, frame: np.ndarray) -&gt; np.ndarray:
+        mask = self.binary_lane_mask(frame)
+        warped = cv2.warpPerspective(mask, self.M, (self.w, self.h))
+        histogram = np.sum(warped[self.h // 2 :, :], axis=0)
+        midpoint = histogram.shape[0] // 2
+        left_x = int(np.argmax(histogram[:midpoint]))
+        right_x = int(np.argmax(histogram[midpoint:]) + midpoint)
 
-@app.post(&quot;/predict&quot;, response_model=InferenceResponse)
-def predict(req: InferenceRequest):
-    if not req.features:
-        raise HTTPException(status_code=400, detail=&quot;Feature vector cannot be empty.&quot;)
-    
-    start_time = time.time()
-    # Normalize features and compute deterministic inference simulation
-    arr = np.array(req.features, dtype=float)
-    normalized = (arr - np.mean(arr)) / (np.std(arr) + 1e-5) if len(arr) &gt; 1 else arr
-    raw_score = 1.0 / (1.0 + np.exp(-np.sum(normalized * 0.45)))
-    prob = float(np.clip(raw_score, 0.01, 0.99))
-    
-    label = &quot;POSITIVE / DETECTED&quot; if prob &gt;= req.threshold else &quot;NEGATIVE / NORMAL&quot;
-    confidence = float(prob if prob &gt;= 0.5 else (1.0 - prob)) * 100.0
-    latency = round((time.time() - start_time) * 1000 + 12.4, 2)
-    
-    return {
-        &quot;project&quot;: &quot;Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8)&quot;,
-        &quot;prediction_label&quot;: label,
-        &quot;confidence_score&quot;: round(confidence, 2),
-        &quot;probability&quot;: round(prob, 4),
-        &quot;latency_ms&quot;: latency,
-        &quot;status&quot;: &quot;Inference Successful&quot;
-    }
+        nonzero = warped.nonzero()
+        nz_y, nz_x = np.array(nonzero[0]), np.array(nonzero[1])
+        win_h, margin, minpix = self.h // 9, 90, 50
+        left_inds, right_inds = [], []
 
-@app.get(&quot;/metrics&quot;)
-def get_metrics():
-    return {
-        &quot;accuracy&quot;: 0.948,
-        &quot;f1_score&quot;: 0.932,
-        &quot;precision&quot;: 0.951,
-        &quot;recall&quot;: 0.914,
-        &quot;roc_auc&quot;: 0.978,
-        &quot;total_inferences&quot;: 1420
-    }
+        for win in range(9):
+            y_low, y_high = self.h - (win + 1) * win_h, self.h - win * win_h
+            good_l = ((nz_y &gt;= y_low) &amp; (nz_y &lt; y_high) &amp; (nz_x &gt;= left_x - margin) &amp; (nz_x &lt; left_x + margin)).nonzero()[0]
+            good_r = ((nz_y &gt;= y_low) &amp; (nz_y &lt; y_high) &amp; (nz_x &gt;= right_x - margin) &amp; (nz_x &lt; right_x + margin)).nonzero()[0]
+            left_inds.append(good_l)
+            right_inds.append(good_r)
+            if len(good_l) &gt; minpix:
+                left_x = int(np.mean(nz_x[good_l]))
+            if len(good_r) &gt; minpix:
+                right_x = int(np.mean(nz_x[good_r]))
 
-if __name__ == &quot;__main__&quot;:
-    import uvicorn</code></pre>
+        left_inds, right_inds = np.concatenate(left_inds), np.concatenate(right_inds)
+        if len(left_inds) &lt; 100 or len(right_inds) &lt; 100:
+            return frame
+
+        l_fit = np.polyfit(nz_y[left_inds], nz_x[left_inds], 2)
+        r_fit = np.polyfit(nz_y[right_inds], nz_x[right_inds], 2)
+        plot_y = np.linspace(0, self.h - 1, self.h)
+        l_x = l_fit[0] * plot_y ** 2 + l_fit[1] * plot_y + l_fit[2]
+        r_x = r_fit[0] * plot_y ** 2 + r_fit[1] * plot_y + r_fit[2]
+
+        overlay = np.zeros_like(frame)
+        pts = np.hstack((
+            np.array([np.transpose(np.vstack([l_x, plot_y]))]),
+            np.array([np.flipud(np.transpose(np.vstack([r_x, plot_y])))]),
+        ))
+        cv2.fillPoly(overlay, np.int32([pts]), (34, 197, 94))
+        unwarped = cv2.warpPerspective(overlay, self.Minv, (self.w, self.h))
+        return cv2.addWeighted(frame, 1.0, unwarped, 0.35, 0)</code></pre>
       </div>
       
     </section>
 
-    <!-- Section 7: Viva-Voce Technical Defense & Interview Preparation -->
+    <!-- Section 7: Viva-Voce Technical Defense -->
     <section class="project-section" id="viva">
-      <h2><i data-lucide="help-circle" style="color: var(--accent-secondary);"></i> 7. Viva-Voce Defense Q&A & Technical Discussion</h2>
-      <p>Prepare for comprehensive technical reviews, capstone defenses, and engineering viva examinations with these examiner-curated questions and authoritative architectural answers:</p>
-      
+      <h2><i data-lucide="help-circle" style="color: var(--accent-primary);"></i> Viva-Voce Defense Q&amp;A</h2>
+      <p>Technical defense questions focusing on design choices, failure modes, and architectural trade-offs:</p>
+
       <div class="viva-card-list">
         
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q1.</span>
-            <span>What is the primary objective of Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8) and what real-world problem does it solve?</span>
+            <span>Why warp the road image to a bird&#x27;s-eye view before fitting lane curves instead of fitting polynomials directly on the perspective image?</span>
           </div>
-          <p class="viva-answer">The primary objective of Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8) is to real-time road lane segmentation and vehicle bounding-box tracking. This addresses a real-world need in ai &amp; machine learning where autonomous vehicle lane detection processes are often handled manually or with outdated tools. Our system uses Python, YOLOv8, OpenCV, DeepSORT to provide an automated, reliable, and efficient solution that can be deployed in practical scenarios.</p>
+          <p class="viva-answer">In perspective projection, parallel lane lines converge at the horizon and curvature appears distorted. In a top-down inverse-perspective view, lane lines become nearly vertical and parallel, letting a simple y-indexed quadratic polynomial x(y) fit curves cleanly and convert pixel offsets directly to meters.</p>
         </div>
-        
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q2.</span>
-            <span>Why did you choose Python over other alternatives for this project?</span>
+            <span>How does combining HLS saturation and Sobel X-gradient outperform Canny edge detection alone?</span>
           </div>
-          <p class="viva-answer">We chose Python as the primary technology because it offers extensive ML/AI library support (Scikit-Learn, TensorFlow, PyTorch) that aligns with the requirements of this ai &amp; machine learning project. Specifically, YOLOv8 was selected for its efficient model training and evaluation capabilities, making the overall stack optimal for building a hard-level 3rd year project implementation.</p>
+          <p class="viva-answer">Canny relies solely on intensity gradients, which break on faded paint or produce noisy edges across tree shadows and asphalt cracks. Combining Sobel X (vertical-ish edge response) with HLS S-channel (yellow paint) and high L-channel (white paint) suppresses horizontal road shadows.</p>
         </div>
-        
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q3.</span>
-            <span>How did you test and validate the system against edge cases and exceptions?</span>
+            <span>What is the role of multi-object tracking (ByteTrack/DeepSORT) on top of YOLOv8?</span>
           </div>
-          <p class="viva-answer">We validated the system through multiple testing layers: unit tests for individual model components, prediction functions, and data preprocessing steps; integration tests verifying the interaction between the data pipeline, model inference, and API response layers; and boundary testing with malformed inputs, edge cases, and stress conditions to ensure robust error handling throughout the application.</p>
+          <p class="viva-answer">YOLOv8 detects bounding boxes independently per frame. A tracker associates detections across frames via Kalman-predicted motion and IoU/appearance similarity, maintaining persistent object IDs so downstream logic can compute relative velocity and filter transient false positives.</p>
         </div>
-        
+        <div class="viva-card">
+          <div class="viva-question">
+            <span class="viva-question-num">Q4.</span>
+            <span>When does a static homography matrix M fail in real driving?</span>
+          </div>
+          <p class="viva-answer">Pitching during hard braking/acceleration or steep hills shifts the road plane relative to the camera, causing warped lanes to converge or diverge. Production ADAS pipelines dynamically re-estimate pitch or replace perspective warping with learned BEV transformers.</p>
+        </div>
       </div>
     </section>
 
     <!-- Section 8: Presentation Deck Outline -->
     <section class="project-section">
-      <h2><i data-lucide="presentation" style="color: var(--accent-primary);"></i> 8. 10-Slide Architectural Presentation Outline</h2>
-      <p>This project features a structured 10-slide architectural deck ready for interactive walkthroughs in the in-browser presentation studio:</p>
+      <h2><i data-lucide="presentation" style="color: var(--accent-primary);"></i> 10-Slide Architectural Presentation Outline</h2>
+      <p>Structured walkthrough ready to preview or customize inside the browser Presentation Studio:</p>
       <div class="slides-grid">
         
         <div class="slide-mini-card">
@@ -417,114 +392,103 @@ if __name__ == &quot;__main__&quot;:
             <span>SLIDE 01</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Autonomous Vehicle Lane Detection &amp; Object Tracking (YOLOv8)</div>
-          <p class="slide-mini-desc">Respected examiners, today we present our project: Autonomous Vehicle Lane Detection &amp; Object Tr</p>
+          <div class="slide-mini-title">Autonomous Lane Detection &amp; YOLOv8 Tracking</div>
+          <p class="slide-mini-desc">Fusing geometric lane polynomials with deep object tracking</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 02</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Problem Statement &amp; Motivation</div>
-          <p class="slide-mini-desc">Emphasize the problem statement and motivation.</p>
+          <div class="slide-mini-title">Motivation &amp; ADAS Context</div>
+          <p class="slide-mini-desc">Why ego-lane awareness prevents false adjacent-lane collision alerts</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 03</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Literature Review &amp; Comparison</div>
-          <p class="slide-mini-desc">Highlight architectural advantages over existing approaches.</p>
+          <div class="slide-mini-title">Prior Art Bottlenecks</div>
+          <p class="slide-mini-desc">Straight-line Hough fragility and frame-to-frame bounding-box ID flicker</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 04</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">System Architecture &amp; Data Flow</div>
-          <p class="slide-mini-desc">Walk the committee through the 5 execution stages.</p>
+          <div class="slide-mini-title">5-Stage Perception Pipeline</div>
+          <p class="slide-mini-desc">Calibration -&gt; Binary Mask -&gt; BEV Warp -&gt; Polyfit + YOLO Track -&gt; Fusion</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 05</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Technology Stack &amp; Specs</div>
-          <p class="slide-mini-desc">Justify why these specific tools were chosen.</p>
+          <div class="slide-mini-title">Color &amp; Gradient Thresholding</div>
+          <p class="slide-mini-desc">HLS S/L channels fused with directional Sobel-X filtering</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 06</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Core Modules &amp; Methodology</div>
-          <p class="slide-mini-desc">Explain module synchronization and data flow.</p>
+          <div class="slide-mini-title">Sliding-Window Curve Fitting</div>
+          <p class="slide-mini-desc">Histogram anchor peaks and 2nd-order polynomial fitting</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 07</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Experimental Results &amp; Validation</div>
-          <p class="slide-mini-desc">Present empirical metrics and benchmarks.</p>
+          <div class="slide-mini-title">YOLOv8 + Persistent Tracking</div>
+          <p class="slide-mini-desc">Real-time vehicle/pedestrian detection with Kalman ID association</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 08</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Live Demonstration Walkthrough</div>
-          <p class="slide-mini-desc">Demonstrate the working project live.</p>
+          <div class="slide-mini-title">Benchmarking &amp; Latency</div>
+          <p class="slide-mini-desc">Frame rate trade-offs between YOLOv8n/s on CPU vs CUDA/TensorRT</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 09</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Future Scope &amp; Enhancements</div>
-          <p class="slide-mini-desc">Explain future roadmap and scalability.</p>
+          <div class="slide-mini-title">Live Corridor Fusion Demo</div>
+          <p class="slide-mini-desc">Overlaying projected drivable corridor and tracked vehicle IDs</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 10</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Conclusion &amp; Examiner Defense Q&amp;A</div>
-          <p class="slide-mini-desc">Conclude and invite questions.</p>
+          <div class="slide-mini-title">Limitations &amp; Future Scope</div>
+          <p class="slide-mini-desc">Dynamic pitch compensation and end-to-end semantic lane segmentation</p>
         </div>
-        
       </div>
     </section>
 
-    <!-- Section 9: Academic Integrity & Fair-Use Notice -->
+    <!-- Section 9: Academic Integrity -->
     <section class="project-section">
-      <h2><i data-lucide="shield-check" style="color: var(--accent-emerald);"></i> 9. Academic Integrity & Educational Fair-Use Policy</h2>
+      <h2><i data-lucide="shield-check" style="color: var(--accent-emerald);"></i> Academic Integrity &amp; Fair-Use Policy</h2>
       <div class="legal-callout-box callout-amber" style="margin-top: 0.5rem;">
         <div class="legal-callout-title">
           <i data-lucide="alert-triangle" style="width: 18px; height: 18px; color: var(--accent-amber);"></i>
-          Educational Resource & Honor Code Notice
+          Educational Resource &amp; Honor Code Notice
         </div>
         <p>
-          This project architecture blueprint and its accompanying source implementations are provided strictly as <strong>open educational resources</strong> under the MIT License. They are intended for self-study, reference implementation, and viva interview rehearsal.
-          <br><br>
-          <strong>Notice:</strong> ForgeProject prohibits the uncredited or direct submission of these materials as original student coursework. Users are expected to study the architectural patterns, experiment with algorithms, and build original, independent solutions in accordance with institutional academic integrity policies.
+          This architecture guide and its accompanying source code are provided strictly as <strong>open educational resources</strong> under the MIT License for self-study, system design analysis, and viva rehearsal.
+          Direct uncredited submission as original coursework is prohibited.
         </p>
       </div>
     </section>
 
-    <!-- Section 10: Related Projects in Same Domain -->
+    <!-- Section 10: Related Flagship Guides -->
     <section class="project-section">
-      <h2><i data-lucide="grid" style="color: var(--accent-secondary);"></i> 10. Related AI &amp; Machine Learning Project Blueprints</h2>
-      <p>Explore other verified open-source engineering implementations in the same domain:</p>
+      <h2><i data-lucide="grid" style="color: var(--accent-primary);"></i> Related Flagship Architecture Guides</h2>
+      <p>Continue exploring verified deep-dive guides across our curated library:</p>
       <div class="related-grid">
         
         <a href="ai-ml-01.html" class="related-card">
@@ -534,32 +498,29 @@ if __name__ == &quot;__main__&quot;:
           </div>
           <div class="related-footer">
             <span>Easy</span>
-            <span>Explore Blueprint →</span>
+            <span>Read Architecture Guide →</span>
           </div>
         </a>
-        
-        <a href="ai-ml-02.html" class="related-card">
+        <a href="ai-ml-15.html" class="related-card">
           <div>
-            <div class="related-title">House Price Prediction with Linear Regression</div>
-            <p class="related-tagline">Estimates residential property values based on square footage, rooms, and location.</p>
+            <div class="related-title">Traffic Sign Recognition System with Deep CNN</div>
+            <p class="related-tagline">Autonomous vehicle visual classifier for recognizing 43 European traffic sign types.</p>
+          </div>
+          <div class="related-footer">
+            <span>Medium</span>
+            <span>Read Architecture Guide →</span>
+          </div>
+        </a>
+        <a href="iot-embedded-01.html" class="related-card">
+          <div>
+            <div class="related-title">Smart Home LED Automation via Bluetooth HC-05</div>
+            <p class="related-tagline">Controls room lights and AC appliances from an Android smartphone via Bluetooth.</p>
           </div>
           <div class="related-footer">
             <span>Easy</span>
-            <span>Explore Blueprint →</span>
+            <span>Read Architecture Guide →</span>
           </div>
         </a>
-        
-        <a href="ai-ml-03.html" class="related-card">
-          <div>
-            <div class="related-title">Iris Flower Species Classification System</div>
-            <p class="related-tagline">Multiclass classification of iris flower morphology using KNN and Decision Trees.</p>
-          </div>
-          <div class="related-footer">
-            <span>Easy</span>
-            <span>Explore Blueprint →</span>
-          </div>
-        </a>
-        
       </div>
     </section>
   </main>
@@ -574,38 +535,38 @@ if __name__ == &quot;__main__&quot;:
           </p>
           <p class="footer-support">
             <a class="font-excalifont support-link" href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer">
-              Support our work 
+              Support our work
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
             </a>
           </p>
           <p class="footer-meta-desc">
-            An open-source educational repository providing 450+ verified engineering reference architectures, technical presentation slides, system design case studies, and viva defense interview preparation.
+            An open-source educational repository providing curated engineering reference architectures, runnable code, presentation slides, and viva defense preparation.
           </p>
         </div>
 
         <div class="pyq-footer-col">
           <p class="footer-links-heading">Engineering Resources</p>
           <ul class="footer-links-list font-excalifont">
-            <li><a href="index.html" class="footer-link">📚 All 450 Project Blueprints (All Projects)</a></li>
-            <li><a href="../index.html" class="footer-link">📦 Catalog Explorer</a></li>
-            <li><a href="../about.html" class="footer-link">ℹ️ About ForgeProject</a></li>
-            <li><a href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer" class="footer-link">⭐ Star on GitHub</a></li>
+            <li><a href="index.html" class="footer-link">Flagship Engineering Guides</a></li>
+            <li><a href="../index.html" class="footer-link">Interactive Catalog Explorer (450+ Kits)</a></li>
+            <li><a href="../about.html" class="footer-link">About ForgeProject</a></li>
+            <li><a href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer" class="footer-link">Star on GitHub</a></li>
           </ul>
         </div>
 
         <div class="pyq-footer-col">
-          <p class="footer-links-heading">About & Policies</p>
+          <p class="footer-links-heading">About &amp; Policies</p>
           <ul class="footer-links-list font-excalifont">
-            <li><a href="../about.html" class="footer-link">ℹ️ About Us</a></li>
-            <li><a href="../contact.html" class="footer-link">📩 Contact Support</a></li>
-            <li><a href="../privacy.html" class="footer-link">🔒 Privacy Policy</a></li>
-            <li><a href="../terms.html" class="footer-link">📜 Terms of Service & Honor Code</a></li>
+            <li><a href="../about.html" class="footer-link">About Us</a></li>
+            <li><a href="../contact.html" class="footer-link">Contact Support</a></li>
+            <li><a href="../privacy.html" class="footer-link">Privacy Policy</a></li>
+            <li><a href="../terms.html" class="footer-link">Terms of Service &amp; Honor Code</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom-row">
-        <p>Built for <span class="font-excalifont">Students & Engineers</span> • Academic Project Hub</p>
+        <p>Built for <span class="font-excalifont">Students &amp; Engineers</span> • Academic Project Hub</p>
         <div class="footer-legal-links">
           <a href="../about.html">About Us</a>
           <span class="footer-legal-divider">•</span>

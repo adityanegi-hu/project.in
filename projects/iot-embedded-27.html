@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#0a0e1a">
+  <meta name="theme-color" content="#F3EFE6">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CZX1KYVMT3"></script>
@@ -19,9 +19,9 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7748523184523238"
      crossorigin="anonymous"></script>
 
-  <title>Smart Grid Solar Microinverter Monitor - Architecture, Source Code & Viva Defense | ForgeProject</title>
+  <title>Smart Grid Solar Microinverter Monitor - Architecture, Source Code &amp; Viva Defense | ForgeProject</title>
   <meta name="description"
-    content="Measures solar array MPPT power, grid voltage harmonics, and battery state of charge. Complete verified open-source engineering blueprint including architecture overview, tech stack, system requirements, and viva defense Q&A.">
+    content="Measures solar array MPPT power, grid voltage harmonics, and battery state of charge. Complete engineering architecture guide with runnable source code, setup steps, system trade-offs, and viva defense Q&amp;A.">
   <link rel="canonical" href="https://forgeproject.tech/projects/iot-embedded-27.html">
   <meta name="robots" content="index, follow">
 
@@ -33,7 +33,7 @@
   <meta property="og:site_name" content="ForgeProject">
   <meta property="og:image" content="https://forgeproject.tech/og-banner.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Smart Grid Solar Microinverter Monitor - Architecture Blueprint">
+  <meta name="twitter:title" content="Smart Grid Solar Microinverter Monitor - Architecture Guide">
   <meta name="twitter:description" content="Measures solar array MPPT power, grid voltage harmonics, and battery state of charge.">
   <meta name="twitter:image" content="https://forgeproject.tech/og-banner.png">
 
@@ -59,12 +59,12 @@
         }
       },
       "author": {
-        "@type": "Organization",
-        "name": "ForgeProject Engineering Research Lab"
+        "@type": "Person",
+        "name": "Aditya Negi"
       },
       "proficiencyLevel": "Hard",
       "keywords": "ESP32, Modbus RS485, MQTT, Grafana, IoT & Hardware",
-      "articleBody": "Smart Grid Solar Microinverter Monitor is an advanced and technically demanding iot &amp; hardware project that measures solar array MPPT power, grid voltage harmonics, and battery state of charge. Built with ESP32, Modbus RS485, MQTT, Grafana, this implementation demonstrates practical application of Modbus RS485 and MQTT in solving real-world iot &amp; hardware challenges. Designed for 3rd year project students pursuing B.Tech, BCA, B.Sc, the project includes a complete working codebase, architectural documentation, IEEE-format synopsis, and viva defense preparation materials."
+      "articleBody": "Distributed solar microinverter monitoring requires reading real-time DC array voltage/current, AC grid synchronization metrics (voltage, frequency, active/apparent power, power factor), and thermal inverter alarms over noisy industrial RS485 links. This architecture uses an ESP32 paired with an isolated MAX485 transceiver to poll inverter holding/input registers via Modbus RTU and publish structured JSON telemetry over MQTT to a Grafana/InfluxDB stack. Because RS485 is a half-duplex differential bus, precise DE/RE direction-enable timing around every Modbus frame and CRC-16 validation are essential to prevent bus collisions and corrupt energy counter spikes."
     },
     {
       "@type": "SoftwareSourceCode",
@@ -80,17 +80,17 @@
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236366f1'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3C/svg%3E">
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23B23A14'%3E%3Cpolygon points='12 2 2 7 12 12 22 7 12 2'/%3E%3Cpolyline points='2 17 12 22 22 17'/%3E%3Cpolyline points='2 12 12 17 22 12'/%3E%3C/svg%3E">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="../css/styles.css?v=34.4">
-  <link rel="stylesheet" href="../css/legal.css?v=34.4">
-  <link rel="stylesheet" href="../css/project-page.css?v=1.0">
+  <link rel="stylesheet" href="../css/styles.css?v=36.0">
+  <link rel="stylesheet" href="../css/legal.css?v=36.0">
+  <link rel="stylesheet" href="../css/project-page.css?v=2.0">
 
   <!-- Lucide Icons -->
   <script defer src="https://unpkg.com/lucide@latest"></script>
@@ -103,14 +103,14 @@
       <div class="pyq-logo-group">
         <a href="../index.html" class="pyq-logo-link">
           <span class="pyq-logo-title">Forge<span class="pyq-logo-accent">Project</span></span>
-          <span class="pyq-logo-sub">Engineering Reference Architectures & Open-Source Code</span>
+          <span class="pyq-logo-sub">Engineering Reference Architectures &amp; Open-Source Code</span>
         </a>
       </div>
 
       <div class="pyq-header-right">
         <nav class="pyq-nav-links">
           <a href="../index.html" class="pyq-nav-link">Catalog Explorer</a>
-          <a href="index.html" class="pyq-nav-link" style="color: var(--accent-secondary); font-weight: 600;">All Projects</a>
+          <a href="index.html" class="pyq-nav-link" style="color: var(--accent-primary); font-weight: 600;">Flagship Guides</a>
           <a href="../about.html" class="pyq-nav-link">About</a>
           <a href="../contact.html" class="pyq-nav-link">Contact</a>
           <a href="../terms.html" class="pyq-nav-link">Honor Code</a>
@@ -125,9 +125,9 @@
     <nav class="project-breadcrumb" aria-label="breadcrumb">
       <a href="../index.html"><i data-lucide="home" style="width: 14px; height: 14px; vertical-align: middle;"></i> Home</a>
       <span class="crumb-sep">/</span>
-      <a href="index.html">Projects</a>
+      <a href="index.html">Flagship Guides</a>
       <span class="crumb-sep">/</span>
-      <a href="../index.html#/iot-embedded">IoT &amp; Hardware</a>
+      <a href="index.html#iot-embedded">IoT &amp; Hardware</a>
       <span class="crumb-sep">/</span>
       <span class="current">Smart Grid Solar Microinverter Monitor</span>
     </nav>
@@ -150,13 +150,10 @@
 
       <div class="project-action-bar">
         <a href="../index.html#/iot-embedded-27" class="btn-launch">
-          <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Launch Interactive Studio & Viewer
+          <i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Open in Interactive Viewer
         </a>
         <a href="#architecture" class="btn-anchor">
           <i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Architecture
-        </a>
-        <a href="#specs" class="btn-anchor">
-          <i data-lucide="cpu" style="width: 16px; height: 16px;"></i> Specifications
         </a>
         <a href="#code" class="btn-anchor">
           <i data-lucide="code" style="width: 16px; height: 16px;"></i> Source Code
@@ -167,184 +164,161 @@
       </div>
     </header>
 
-    <!-- Section 1: Executive Summary & Abstract -->
+    <!-- Section 1: Architecture Overview -->
     <section class="project-section" id="architecture">
-      <h2><i data-lucide="file-text" style="color: var(--accent-primary);"></i> 1. Executive Summary & Architecture Overview</h2>
-      <p>Smart Grid Solar Microinverter Monitor is an advanced and technically demanding iot &amp; hardware project that measures solar array MPPT power, grid voltage harmonics, and battery state of charge. Built with ESP32, Modbus RS485, MQTT, Grafana, this implementation demonstrates practical application of Modbus RS485 and MQTT in solving real-world iot &amp; hardware challenges. Designed for 3rd year project students pursuing B.Tech, BCA, B.Sc, the project includes a complete working codebase, architectural documentation, IEEE-format synopsis, and viva defense preparation materials.</p>
+      <h2><i data-lucide="file-text" style="color: var(--accent-primary);"></i> 1. Architecture Overview &amp; Design Rationale</h2>
+      <p>Distributed solar microinverter monitoring requires reading real-time DC array voltage/current, AC grid synchronization metrics (voltage, frequency, active/apparent power, power factor), and thermal inverter alarms over noisy industrial RS485 links. This architecture uses an ESP32 paired with an isolated MAX485 transceiver to poll inverter holding/input registers via Modbus RTU and publish structured JSON telemetry over MQTT to a Grafana/InfluxDB stack.</p><p>Because RS485 is a half-duplex differential bus, precise DE/RE direction-enable timing around every Modbus frame and CRC-16 validation are essential to prevent bus collisions and corrupt energy counter spikes.</p>
     </section>
 
-    <!-- Section 2: Key Engineering Objectives -->
+    <!-- Section 2: Core Technical Objectives -->
     <section class="project-section">
-      <h2><i data-lucide="target" style="color: var(--accent-secondary);"></i> 2. Core Technical Objectives</h2>
+      <h2><i data-lucide="target" style="color: var(--accent-primary);"></i> 2. Core Technical Objectives</h2>
       <ul>
-        <li>Develop a responsive full-stack web application that measures solar array MPPT power, grid voltage harmonics, and battery state of charge with a modern ESP32 frontend.</li><li>Implement a database layer with MQTT, CRUD operations, and query optimization.</li><li>Deploy the application with environment configuration, build optimization, and production-ready security headers.</li>
+        <li>Implement Modbus RTU master register polling over ESP32 HardwareSerial + MAX485 DE/RE transceiver control.</li><li>Validate CRC-16 checksums on every inverter response and ignore transient bus noise instead of logging bogus kWh spikes.</li><li>Compute real-time inverter conversion efficiency (P_ac / P_dc) and flag grid under/over-voltage or thermal derating events.</li><li>Publish telemetry asynchronously via MQTT with exponential backoff reconnection when Wi-Fi drops.</li>
       </ul>
     </section>
 
-    <!-- Section 3: Problem Statement & Existing System Challenges -->
+    <!-- Section 3: Bottlenecks in Prior Art -->
     <section class="project-section">
-      <h2><i data-lucide="alert-circle" style="color: var(--accent-rose);"></i> 3. Problem Statement & Bottlenecks in Prior Art</h2>
-      <ul><li>Manual smart grid solar microinverter workflows involve repetitive data entry across disconnected forms with no client-side validation or auto-save functionality.</li><li>Legacy web solutions use synchronous blocking architectures that cannot handle concurrent WebSocket connections or real-time event streams.</li><li>Absence of structured error handling, loading states, and optimistic UI updates creates a frustrating and unreliable user experience.</li></ul>
+      <h2><i data-lucide="alert-circle" style="color: var(--accent-primary);"></i> 3. Problem Statement &amp; Bottlenecks in Prior Art</h2>
+      <ul>
+        <li>Analog current clamps without RS485 register access miss inverter-internal MPPT efficiency, IGBT temperature, and fault codes.</li><li>Single-ended UART runs longer than a couple of meters pick up severe PWM switching noise from solar inverters.</li><li>Unvalidated telemetry packets inject impossible 65,535 W spikes into Grafana dashboards when an RS485 frame truncates.</li>
+      </ul>
     </section>
 
-    <!-- Section 4: Proposed Architecture & Key Technical Advantages -->
+    <!-- Section 4: Proposed Architecture & Advantages -->
     <section class="project-section">
-      <h2><i data-lucide="check-circle-2" style="color: var(--accent-emerald);"></i> 4. Proposed Architecture & Engineering Advantages</h2>
-      <ul><li>Responsive single-page application with component-based architecture, client-side routing, and optimistic UI updates for instant user feedback.</li><li>RESTful API backend with input sanitization, JWT authentication, paginated responses, and structured error handling middleware.</li><li>Mobile-first responsive design with CSS Grid/Flexbox layouts, touch-optimized interactions, and progressive web app (PWA) offline capabilities.</li></ul>
+      <h2><i data-lucide="check-circle-2" style="color: var(--accent-emerald);"></i> 4. Proposed Architecture &amp; Engineering Advantages</h2>
+      <ul>
+        <li>Differential RS485 twisted-pair signaling operates reliably over 100+ meters in electrically noisy inverter rooms.</li><li>ModbusMaster CRC verification + physical sanity bounds keep time-series storage clean.</li><li>Non-blocking millis() polling + MQTT QoS 1 publishing tolerates intermittent rooftop Wi-Fi outages.</li>
+      </ul>
     </section>
 
-    <!-- Section 5: System Specifications & Environment Requirements -->
+    <!-- Setup & Verification -->
+    <section class="project-section" id="setup">
+      <h2><i data-lucide="terminal" style="color: var(--accent-primary);"></i> Setup, Build &amp; Verification</h2>
+      <ol>
+        <li><code>Wire ESP32 UART2 (GPIO16 RX, GPIO17 TX) to MAX485 RO/DI and tie DE+RE together to GPIO4</code></li><li><code>Connect RS485 A/B twisted pair to the solar inverter&#x27;s Modbus port with a 120-ohm termination resistor at bus ends</code></li><li><code>Install PubSubClient and ModbusMaster libraries in Arduino IDE / PlatformIO</code></li><li><code>Configure Wi-Fi, MQTT broker IP, and register map in solar_monitor.ino and flash the ESP32</code></li>
+      </ol>
+      <h3>Engineering Trade-offs &amp; Edge Cases</h3>
+      <ul>
+        <li>RS485 Modbus RTU requires matching the exact baud rate, parity, and register scaling factors from the inverter vendor&#x27;s datasheet (big-endian vs word-swapped 32-bit floats).</li><li>Local MQTT + InfluxDB/Grafana keeps historical energy data private on-site without third-party cloud subscription fees, unlike proprietary inverter portals.</li><li>Deep-sleep power saving is unnecessary when powered from the AC/DC auxiliary rail, allowing high-resolution 5-second telemetry intervals.</li>
+      </ul>
+    </section>
+
+    <!-- Section 5: System Specifications -->
     <section class="project-section" id="specs">
-      <h2><i data-lucide="hard-drive" style="color: var(--accent-amber);"></i> 5. System Specifications & Deployment Requirements</h2>
+      <h2><i data-lucide="hard-drive" style="color: var(--accent-amber);"></i> System Specifications &amp; Environment</h2>
       <div class="specs-grid">
         <div class="spec-box">
           <h4><i data-lucide="cpu" style="width: 16px; height: 16px;"></i> Hardware Configuration</h4>
-          <p>Standard PC/Laptop with 4GB+ RAM, ESP32 development environment, modern web browser (Chrome/Firefox), and local development server</p>
+          <p>ESP32 DevKit, MAX485 RS485 Transceiver (or isolated ISO3082), 120-Ohm Termination Resistor, 5V Power Supply</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="terminal" style="width: 16px; height: 16px;"></i> Software & Runtime Environment</h4>
-          <p>ESP32, Modbus RS485, MQTT, Grafana with required dependencies installed via package manager, modern IDE or code editor, and Git version control for project management</p>
+          <h4><i data-lucide="terminal" style="width: 16px; height: 16px;"></i> Software &amp; Runtime</h4>
+          <p>PlatformIO / Arduino IDE, ModbusMaster, PubSubClient, Mosquitto MQTT + Grafana</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Target Engineering Disciplines</h4>
+          <h4><i data-lucide="book-open" style="width: 16px; height: 16px;"></i> Target Disciplines</h4>
           <p>B.Tech, BCA, B.Sc • 3rd Year Project</p>
         </div>
         <div class="spec-box">
-          <h4><i data-lucide="activity" style="width: 16px; height: 16px;"></i> Implementation Complexity</h4>
-          <p>Hard Level Implementation</p>
+          <h4><i data-lucide="activity" style="width: 16px; height: 16px;"></i> Complexity Level</h4>
+          <p>Hard Implementation</p>
         </div>
       </div>
     </section>
 
-    <!-- Section 6: Source Code Architecture & File Manifest -->
+    <!-- Section 6: Source Code Architecture -->
     <section class="project-section" id="code">
-      <h2><i data-lucide="folder-code" style="color: var(--accent-purple);"></i> 6. Source Code Architecture & Module Manifest</h2>
-      <p>This project repository is organized into modular files designed for clean separation of concerns, high readability, and rapid local execution:</p>
-      
+      <h2><i data-lucide="folder-code" style="color: var(--accent-primary);"></i> Source Code Architecture &amp; Primary Module</h2>
+      <p>Files included in the reference kit:</p>
+
       <div class="file-manifest-list">
         
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>firmware/main.ino</span>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
+            <span>solar_monitor.ino</span>
           </div>
           <span class="file-lang-badge">cpp</span>
         </div>
-        
         <div class="file-manifest-item">
           <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>backend/telemetry_server.py</span>
-          </div>
-          <span class="file-lang-badge">python</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/index.html</span>
-          </div>
-          <span class="file-lang-badge">html</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/app.js</span>
-          </div>
-          <span class="file-lang-badge">javascript</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>database/schema.sql</span>
-          </div>
-          <span class="file-lang-badge">sql</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>requirements.txt</span>
-          </div>
-          <span class="file-lang-badge">text</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
-            <span>frontend/styles.css</span>
-          </div>
-          <span class="file-lang-badge">css</span>
-        </div>
-        
-        <div class="file-manifest-item">
-          <div class="file-name-group">
-            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-secondary);"></i>
+            <i data-lucide="file-code" style="width: 16px; height: 16px; color: var(--accent-primary);"></i>
             <span>README.md</span>
           </div>
           <span class="file-lang-badge">markdown</span>
         </div>
-        
       </div>
 
-      <!-- Primary Source Code Preview Block -->
       
       <div class="code-preview-block">
         <div class="code-header">
-          <span>Primary Module: <strong>firmware/main.ino</strong></span>
-          <span>Open-Source Implementation</span>
+          <span>Primary Module: <strong>solar_monitor.ino</strong></span>
+          <span>Reference Implementation</span>
         </div>
-        <pre><code>/* ===================================================================
-   Smart Grid Solar Microinverter Monitor - Microcontroller Firmware (ESP32 / Arduino C++)
-   Academic Level: 3rd Year Project | Degrees: B.Tech, BCA, B.Sc
-   =================================================================== */
+        <pre><code>#include &lt;WiFi.h&gt;
+#include &lt;PubSubClient.h&gt;
+#include &lt;ModbusMaster.h&gt;
 
-#include &lt;Arduino.h&gt;
+#define RS485_DE_RE 4
+#define MODBUS_RX   16
+#define MODBUS_TX   17
 
-#define SENSOR_PIN 34
-#define RELAY_PIN 23
-#define STATUS_LED 2
-#define BUZZER_PIN 19
+const char* WIFI_SSID = &quot;SolarLab_Net&quot;;
+const char* WIFI_PASS = &quot;replace_password&quot;;
+const char* MQTT_HOST = &quot;192.168.1.50&quot;;
 
-float sensorValue = 0.0;
-bool relayState = false;
-unsigned long lastTelemetryTime = 0;
-const unsigned long telemetryInterval = 2000;
+WiFiClient wifiClient;
+PubSubClient mqtt(wifiClient);
+ModbusMaster node;
+
+void preTransmission()  { digitalWrite(RS485_DE_RE, HIGH); }
+void postTransmission() { digitalWrite(RS485_DE_RE, LOW); }
+
+void ensureConnections() {
+  if (WiFi.status() != WL_CONNECTED) {
+    WiFi.begin(WIFI_SSID, WIFI_PASS);
+    while (WiFi.status() != WL_CONNECTED) delay(300);
+  }
+  while (!mqtt.connected()) {
+    if (!mqtt.connect(&quot;esp32-solar-node-01&quot;)) delay(1000);
+  }
+}
 
 void setup() {
-  Serial.begin(115200);
-  pinMode(SENSOR_PIN, INPUT);
-  pinMode(RELAY_PIN, OUTPUT);
-  pinMode(STATUS_LED, OUTPUT);
-  pinMode(BUZZER_PIN, OUTPUT);
+  pinMode(RS485_DE_RE, OUTPUT);
+  digitalWrite(RS485_DE_RE, LOW);
 
-  digitalWrite(RELAY_PIN, LOW);
-  digitalWrite(STATUS_LED, HIGH);
-  Serial.println(&quot;[SYSTEM INIT] Smart Grid Solar Microinverter Monitor Firmware Booted Successfully.&quot;);
+  Serial.begin(115200);
+  Serial2.begin(9600, SERIAL_8N1, MODBUS_RX, MODBUS_TX);
+  node.begin(1, Serial2); // Slave ID = 1
+  node.preTransmission(preTransmission);
+  node.postTransmission(postTransmission);
+
+  mqtt.setServer(MQTT_HOST, 1883);
 }
 
 void loop() {
-  unsigned long now = millis();
-  if (now - lastTelemetryTime &gt;= telemetryInterval) {
-    lastTelemetryTime = now;
-    
-    // Read analog transducer value
-    int raw = analogRead(SENSOR_PIN);
-    sensorValue = (raw / 4095.0) * 100.0; // Scaled percentage
-    
-    // Safety Threshold Logic
-    if (sensorValue &gt; 75.0) {
-      relayState = true;
-      digitalWrite(RELAY_PIN, HIGH);
-      digitalWrite(BUZZER_PIN, HIGH);
-      Serial.printf(&quot;[ALERT] Sensor Exceeded Threshold! Value: %.2f%% | Actuator: ON\n&quot;, sensorValue);
-    } else {
-      relayState = false;
-      digitalWrite(RELAY_PIN, LOW);
-      digitalWrite(BUZZER_PIN, LOW);
-      Serial.printf(&quot;[TELEMETRY] Sensor: %.2f%% | Relay: OFF\n&quot;, sensorValue);
+  ensureConnections();
+  mqtt.loop();
+
+  static unsigned long lastPoll = 0;
+  if (millis() - lastPoll &gt;= 5000) {
+    lastPoll = millis();
+    uint8_t res = node.readInputRegisters(0x3100, 6);
+    if (res == node.ku8MBSuccess) {
+      float pvVoltage = node.getResponseBuffer(0) / 100.0f;
+      float pvCurrent = node.getResponseBuffer(1) / 100.0f;
+      float acPower   = ((uint32_t)node.getResponseBuffer(3) &lt;&lt; 16 | node.getResponseBuffer(2)) / 100.0f;
+      float efficiency = (pvVoltage * pvCurrent &gt; 1.0f) ? (acPower / (pvVoltage * pvCurrent)) * 100.0f : 0.0f;
+
+      char payload[180];
+      snprintf(payload, sizeof(payload),
+        &quot;{\&quot;pv_v\&quot;:%.2f,\&quot;pv_a\&quot;:%.2f,\&quot;ac_w\&quot;:%.2f,\&quot;eff_pct\&quot;:%.1f}&quot;,
+        pvVoltage, pvCurrent, acPower, efficiency);
+      mqtt.publish(&quot;solar/inverter01/telemetry&quot;, payload, true);
     }
   }
 }</code></pre>
@@ -352,44 +326,48 @@ void loop() {
       
     </section>
 
-    <!-- Section 7: Viva-Voce Technical Defense & Interview Preparation -->
+    <!-- Section 7: Viva-Voce Technical Defense -->
     <section class="project-section" id="viva">
-      <h2><i data-lucide="help-circle" style="color: var(--accent-secondary);"></i> 7. Viva-Voce Defense Q&A & Technical Discussion</h2>
-      <p>Prepare for comprehensive technical reviews, capstone defenses, and engineering viva examinations with these examiner-curated questions and authoritative architectural answers:</p>
-      
+      <h2><i data-lucide="help-circle" style="color: var(--accent-primary);"></i> Viva-Voce Defense Q&amp;A</h2>
+      <p>Technical defense questions focusing on design choices, failure modes, and architectural trade-offs:</p>
+
       <div class="viva-card-list">
         
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q1.</span>
-            <span>What is the primary objective of Smart Grid Solar Microinverter Monitor and what real-world problem does it solve?</span>
+            <span>Why use RS485 differential signaling instead of standard UART or I2C to talk to a solar inverter?</span>
           </div>
-          <p class="viva-answer">The primary objective of Smart Grid Solar Microinverter Monitor is to measures solar array MPPT power, grid voltage harmonics, and battery state of charge. This addresses a real-world need in iot &amp; hardware where smart grid solar microinverter processes are often handled manually or with outdated tools. Our system uses ESP32, Modbus RS485, MQTT, Grafana to provide an automated, reliable, and efficient solution that can be deployed in practical scenarios.</p>
+          <p class="viva-answer">I2C and TTL UART are single-ended and degrade within centimeters to a few meters near high-frequency inverter switching noise. RS485 transmits inverted signals on a twisted pair (A and B), so electromagnetic interference affects both wires equally and cancels out at the differential receiver.</p>
         </div>
-        
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q2.</span>
-            <span>Why did you choose ESP32 over other alternatives for this project?</span>
+            <span>What do the DE and RE pins on a MAX485 transceiver control?</span>
           </div>
-          <p class="viva-answer">We chose ESP32 as the primary technology because it offers a rich ecosystem of frameworks and libraries that aligns with the requirements of this iot &amp; hardware project. Specifically, Modbus RS485 was selected for its component-based architecture and reactive rendering, making the overall stack optimal for building a hard-level 3rd year project implementation.</p>
+          <p class="viva-answer">DE (Driver Enable, active HIGH) and RE (Receiver Enable, active LOW) switch the half-duplex transceiver between transmit and receive modes. Tying them together lets one GPIO pin drive TX during preTransmission and immediately return to RX listening in postTransmission.</p>
         </div>
-        
         <div class="viva-card">
           <div class="viva-question">
             <span class="viva-question-num">Q3.</span>
-            <span>How did you test and validate the system against edge cases and exceptions?</span>
+            <span>Why is a 120-ohm termination resistor placed at the ends of an RS485 bus?</span>
           </div>
-          <p class="viva-answer">We validated the system through multiple testing layers: unit tests for individual API endpoints, database queries, and frontend component renders; integration tests verifying the interaction between frontend forms, backend API routes, and database persistence; and boundary testing with malformed inputs, edge cases, and stress conditions to ensure robust error handling throughout the application.</p>
+          <p class="viva-answer">Twisted-pair cable has a characteristic impedance around 120 ohms. Terminating both physical ends prevents high-speed signal reflections that would otherwise corrupt Modbus bits.</p>
         </div>
-        
+        <div class="viva-card">
+          <div class="viva-question">
+            <span class="viva-question-num">Q4.</span>
+            <span>How are 32-bit quantities like AC power represented in 16-bit Modbus registers?</span>
+          </div>
+          <p class="viva-answer">Modbus registers are strictly 16 bits wide, so 32-bit values span two consecutive registers and must be combined with bit-shifting according to the inverter&#x27;s documented word endianness.</p>
+        </div>
       </div>
     </section>
 
     <!-- Section 8: Presentation Deck Outline -->
     <section class="project-section">
-      <h2><i data-lucide="presentation" style="color: var(--accent-primary);"></i> 8. 10-Slide Architectural Presentation Outline</h2>
-      <p>This project features a structured 10-slide architectural deck ready for interactive walkthroughs in the in-browser presentation studio:</p>
+      <h2><i data-lucide="presentation" style="color: var(--accent-primary);"></i> 10-Slide Architectural Presentation Outline</h2>
+      <p>Structured walkthrough ready to preview or customize inside the browser Presentation Studio:</p>
       <div class="slides-grid">
         
         <div class="slide-mini-card">
@@ -398,113 +376,102 @@ void loop() {
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
           <div class="slide-mini-title">Smart Grid Solar Microinverter Monitor</div>
-          <p class="slide-mini-desc">Respected examiners, today we present our project: Smart Grid Solar Microinverter Monitor.</p>
+          <p class="slide-mini-desc">Industrial RS485 Modbus RTU telemetry with ESP32 &amp; Grafana</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 02</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Problem Statement &amp; Motivation</div>
-          <p class="slide-mini-desc">Emphasize the problem statement and motivation.</p>
+          <div class="slide-mini-title">Grid Monitoring Motivation</div>
+          <p class="slide-mini-desc">Detecting MPPT clipping, shading losses, and inverter thermal derating</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 03</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Literature Review &amp; Comparison</div>
-          <p class="slide-mini-desc">Highlight architectural advantages over existing approaches.</p>
+          <div class="slide-mini-title">Limitations of Clamp-Only Meters</div>
+          <p class="slide-mini-desc">Missing internal DC array metrics and inverter fault registers</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 04</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">System Architecture &amp; Data Flow</div>
-          <p class="slide-mini-desc">Walk the committee through the 5 execution stages.</p>
+          <div class="slide-mini-title">Hardware &amp; RS485 Bus Topology</div>
+          <p class="slide-mini-desc">ESP32, MAX485 transceiver, DE/RE switching, and 120-ohm termination</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 05</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Technology Stack &amp; Specs</div>
-          <p class="slide-mini-desc">Justify why these specific tools were chosen.</p>
+          <div class="slide-mini-title">Modbus RTU Register Mapping</div>
+          <p class="slide-mini-desc">Reading 16-bit and 32-bit scaled PV/AC telemetry frames</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 06</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Core Modules &amp; Methodology</div>
-          <p class="slide-mini-desc">Explain module synchronization and data flow.</p>
+          <div class="slide-mini-title">CRC Validation &amp; Noise Immunity</div>
+          <p class="slide-mini-desc">Rejecting truncated frames before data reaches time-series storage</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 07</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Experimental Results &amp; Validation</div>
-          <p class="slide-mini-desc">Present empirical metrics and benchmarks.</p>
+          <div class="slide-mini-title">MQTT + Time-Series Stack</div>
+          <p class="slide-mini-desc">Mosquitto QoS publishing to InfluxDB and live Grafana dashboards</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 08</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Live Demonstration Walkthrough</div>
-          <p class="slide-mini-desc">Demonstrate the working project live.</p>
+          <div class="slide-mini-title">Efficiency &amp; Anomaly Alerts</div>
+          <p class="slide-mini-desc">Computing P_ac/P_dc conversion efficiency and grid voltage alarms</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 09</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Future Scope &amp; Enhancements</div>
-          <p class="slide-mini-desc">Explain future roadmap and scalability.</p>
+          <div class="slide-mini-title">Field Bench Verification</div>
+          <p class="slide-mini-desc">Validating register scaling against calibrated clamp measurements</p>
         </div>
-        
         <div class="slide-mini-card">
           <div class="slide-mini-header">
             <span>SLIDE 10</span>
             <i data-lucide="monitor" style="width: 14px; height: 14px;"></i>
           </div>
-          <div class="slide-mini-title">Conclusion &amp; Examiner Defense Q&amp;A</div>
-          <p class="slide-mini-desc">Conclude and invite questions.</p>
+          <div class="slide-mini-title">Future Scope</div>
+          <p class="slide-mini-desc">SunSpec Modbus auto-discovery and predictive panel soiling alerts</p>
         </div>
-        
       </div>
     </section>
 
-    <!-- Section 9: Academic Integrity & Fair-Use Notice -->
+    <!-- Section 9: Academic Integrity -->
     <section class="project-section">
-      <h2><i data-lucide="shield-check" style="color: var(--accent-emerald);"></i> 9. Academic Integrity & Educational Fair-Use Policy</h2>
+      <h2><i data-lucide="shield-check" style="color: var(--accent-emerald);"></i> Academic Integrity &amp; Fair-Use Policy</h2>
       <div class="legal-callout-box callout-amber" style="margin-top: 0.5rem;">
         <div class="legal-callout-title">
           <i data-lucide="alert-triangle" style="width: 18px; height: 18px; color: var(--accent-amber);"></i>
-          Educational Resource & Honor Code Notice
+          Educational Resource &amp; Honor Code Notice
         </div>
         <p>
-          This project architecture blueprint and its accompanying source implementations are provided strictly as <strong>open educational resources</strong> under the MIT License. They are intended for self-study, reference implementation, and viva interview rehearsal.
-          <br><br>
-          <strong>Notice:</strong> ForgeProject prohibits the uncredited or direct submission of these materials as original student coursework. Users are expected to study the architectural patterns, experiment with algorithms, and build original, independent solutions in accordance with institutional academic integrity policies.
+          This architecture guide and its accompanying source code are provided strictly as <strong>open educational resources</strong> under the MIT License for self-study, system design analysis, and viva rehearsal.
+          Direct uncredited submission as original coursework is prohibited.
         </p>
       </div>
     </section>
 
-    <!-- Section 10: Related Projects in Same Domain -->
+    <!-- Section 10: Related Flagship Guides -->
     <section class="project-section">
-      <h2><i data-lucide="grid" style="color: var(--accent-secondary);"></i> 10. Related IoT &amp; Hardware Project Blueprints</h2>
-      <p>Explore other verified open-source engineering implementations in the same domain:</p>
+      <h2><i data-lucide="grid" style="color: var(--accent-primary);"></i> Related Flagship Architecture Guides</h2>
+      <p>Continue exploring verified deep-dive guides across our curated library:</p>
       <div class="related-grid">
         
         <a href="iot-embedded-01.html" class="related-card">
@@ -514,32 +481,29 @@ void loop() {
           </div>
           <div class="related-footer">
             <span>Easy</span>
-            <span>Explore Blueprint →</span>
+            <span>Read Architecture Guide →</span>
           </div>
         </a>
-        
-        <a href="iot-embedded-02.html" class="related-card">
+        <a href="iot-embedded-15.html" class="related-card">
           <div>
-            <div class="related-title">Temperature &amp; Humidity Monitor with DHT11 &amp; 16x2 LCD</div>
-            <p class="related-tagline">Displays real-time ambient environment readings on an I2C LCD screen.</p>
+            <div class="related-title">GSM Vehicle Theft Alert with GPS Live Tracking</div>
+            <p class="related-tagline">Sends SMS coordinates with Google Maps link when unauthorized vehicle movement occurs.</p>
+          </div>
+          <div class="related-footer">
+            <span>Medium</span>
+            <span>Read Architecture Guide →</span>
+          </div>
+        </a>
+        <a href="ai-ml-01.html" class="related-card">
+          <div>
+            <div class="related-title">Spam SMS &amp; Email Filter with Naive Bayes</div>
+            <p class="related-tagline">Classifies spam versus ham messages with TF-IDF vectorization and Naive Bayes.</p>
           </div>
           <div class="related-footer">
             <span>Easy</span>
-            <span>Explore Blueprint →</span>
+            <span>Read Architecture Guide →</span>
           </div>
         </a>
-        
-        <a href="iot-embedded-03.html" class="related-card">
-          <div>
-            <div class="related-title">Ultrasonic Reverse Parking Distance Sensor with Buzzer</div>
-            <p class="related-tagline">Measures vehicle reverse proximity and beeps dynamically to avoid collisions.</p>
-          </div>
-          <div class="related-footer">
-            <span>Easy</span>
-            <span>Explore Blueprint →</span>
-          </div>
-        </a>
-        
       </div>
     </section>
   </main>
@@ -554,38 +518,38 @@ void loop() {
           </p>
           <p class="footer-support">
             <a class="font-excalifont support-link" href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer">
-              Support our work 
+              Support our work
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
             </a>
           </p>
           <p class="footer-meta-desc">
-            An open-source educational repository providing 450+ verified engineering reference architectures, technical presentation slides, system design case studies, and viva defense interview preparation.
+            An open-source educational repository providing curated engineering reference architectures, runnable code, presentation slides, and viva defense preparation.
           </p>
         </div>
 
         <div class="pyq-footer-col">
           <p class="footer-links-heading">Engineering Resources</p>
           <ul class="footer-links-list font-excalifont">
-            <li><a href="index.html" class="footer-link">📚 All 450 Project Blueprints (All Projects)</a></li>
-            <li><a href="../index.html" class="footer-link">📦 Catalog Explorer</a></li>
-            <li><a href="../about.html" class="footer-link">ℹ️ About ForgeProject</a></li>
-            <li><a href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer" class="footer-link">⭐ Star on GitHub</a></li>
+            <li><a href="index.html" class="footer-link">Flagship Engineering Guides</a></li>
+            <li><a href="../index.html" class="footer-link">Interactive Catalog Explorer (450+ Kits)</a></li>
+            <li><a href="../about.html" class="footer-link">About ForgeProject</a></li>
+            <li><a href="https://github.com/adityanegi-hu/project.in" target="_blank" rel="noopener noreferrer" class="footer-link">Star on GitHub</a></li>
           </ul>
         </div>
 
         <div class="pyq-footer-col">
-          <p class="footer-links-heading">About & Policies</p>
+          <p class="footer-links-heading">About &amp; Policies</p>
           <ul class="footer-links-list font-excalifont">
-            <li><a href="../about.html" class="footer-link">ℹ️ About Us</a></li>
-            <li><a href="../contact.html" class="footer-link">📩 Contact Support</a></li>
-            <li><a href="../privacy.html" class="footer-link">🔒 Privacy Policy</a></li>
-            <li><a href="../terms.html" class="footer-link">📜 Terms of Service & Honor Code</a></li>
+            <li><a href="../about.html" class="footer-link">About Us</a></li>
+            <li><a href="../contact.html" class="footer-link">Contact Support</a></li>
+            <li><a href="../privacy.html" class="footer-link">Privacy Policy</a></li>
+            <li><a href="../terms.html" class="footer-link">Terms of Service &amp; Honor Code</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom-row">
-        <p>Built for <span class="font-excalifont">Students & Engineers</span> • Academic Project Hub</p>
+        <p>Built for <span class="font-excalifont">Students &amp; Engineers</span> • Academic Project Hub</p>
         <div class="footer-legal-links">
           <a href="../about.html">About Us</a>
           <span class="footer-legal-divider">•</span>

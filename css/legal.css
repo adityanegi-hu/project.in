@@ -66,9 +66,9 @@
   letter-spacing: 0.05em;
   padding: 0.3rem 0.75rem;
   border-radius: var(--radius-full);
-  background: rgba(99, 102, 241, 0.12);
+  background: rgba(178, 58, 20, 0.1);
   color: var(--accent-primary);
-  border: 1px solid rgba(99, 102, 241, 0.3);
+  border: 1px solid rgba(178, 58, 20, 0.28);
   margin-bottom: 1rem;
 }
 
@@ -178,8 +178,8 @@
 }
 
 .legal-callout-box {
-  background: rgba(99, 102, 241, 0.08);
-  border: 1px solid rgba(99, 102, 241, 0.25);
+  background: rgba(178, 58, 20, 0.06);
+  border: 1px solid rgba(178, 58, 20, 0.22);
   border-left: 4px solid var(--accent-primary);
   border-radius: var(--radius-md);
   padding: 1.25rem 1.5rem;
